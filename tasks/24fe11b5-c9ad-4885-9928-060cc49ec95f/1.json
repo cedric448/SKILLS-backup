@@ -1,0 +1,9 @@
+{
+  "subject": "分析 Claude Code Skills 发现机制",
+  "description": "深入分析 Claude Code 如何通过 system prompt 和 Skill tool 来发现和使用已安装的 skills,研究其工作原理和最佳实践",
+  "activeForm": "分析 Skills 发现机制",
+  "status": "completed",
+  "id": "1",
+  "createdAt": 1772203833540,
+  "updatedAt": 1772203853245
+}

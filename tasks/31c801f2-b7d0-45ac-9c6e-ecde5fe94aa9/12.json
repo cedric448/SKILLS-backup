@@ -1,0 +1,9 @@
+{
+  "subject": "保存重构决策记录到记忆系统",
+  "description": "将重构方案、实施步骤、关键决策保存到项目记忆文件",
+  "activeForm": "保存重构决策记录",
+  "status": "in_progress",
+  "id": "12",
+  "createdAt": 1772117586400,
+  "updatedAt": 1772118098344
+}

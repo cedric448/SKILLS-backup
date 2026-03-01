@@ -1,0 +1,9 @@
+{
+  "subject": "使用大模型实现智能内容筛选",
+  "description": "集成大模型API(如OpenAI/Claude/通义千问等),通过语义理解判断文章标题是否与AI/创业/融资相关,实现智能内容过滤",
+  "activeForm": "实现内容筛选逻辑",
+  "status": "completed",
+  "id": "8",
+  "createdAt": 1771320723909,
+  "updatedAt": 1771321481374
+}

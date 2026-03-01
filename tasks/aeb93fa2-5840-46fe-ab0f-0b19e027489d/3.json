@@ -1,0 +1,9 @@
+{
+  "subject": "创建 Mock RSS 服务并存储源数据",
+  "description": "创建模拟今天看假的 RSS API 服务，支持存储 RSS 源配置，并在每天 8:55、12:55、19:55 触发 n8n 工作流",
+  "activeForm": "创建 Mock RSS 服务",
+  "status": "completed",
+  "id": "3",
+  "createdAt": 1771562773571,
+  "updatedAt": 1771563038419
+}

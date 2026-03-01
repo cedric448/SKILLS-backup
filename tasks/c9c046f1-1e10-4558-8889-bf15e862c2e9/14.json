@@ -1,0 +1,9 @@
+{
+  "subject": "更新 RSS 源配置",
+  "description": "读取用户更新的 4 个公众号 RSS 配置,验证数据格式",
+  "activeForm": "更新 RSS 源配置",
+  "status": "completed",
+  "id": "14",
+  "createdAt": 1771594588370,
+  "updatedAt": 1771594678845
+}

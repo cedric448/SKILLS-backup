@@ -1,0 +1,9 @@
+{
+  "subject": "生成分析报告文档",
+  "description": "生成Markdown格式的分析报告并转换为PDF文档",
+  "activeForm": "正在生成分析报告文档",
+  "status": "completed",
+  "id": "5",
+  "createdAt": 1771126863853,
+  "updatedAt": 1771127007278
+}

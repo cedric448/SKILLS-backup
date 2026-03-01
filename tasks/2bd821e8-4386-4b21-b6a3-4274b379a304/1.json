@@ -1,0 +1,9 @@
+{
+  "subject": "筛选并分类 AI 相关文章",
+  "description": "判断提供的 15 篇文章是否与 AI 相关，并根据 AIGC、AI初创、AI融资、大模型、AI产品进行分类，输出 JSON 格式。",
+  "activeForm": "正在筛选文章并生成分类报告...",
+  "status": "completed",
+  "id": "1",
+  "createdAt": 1772154400518,
+  "updatedAt": 1772154412624
+}

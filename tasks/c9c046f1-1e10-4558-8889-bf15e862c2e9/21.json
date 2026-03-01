@@ -1,0 +1,9 @@
+{
+  "subject": "优化企业微信批量推送为每批20条",
+  "description": "确认wechat_pusher.py中的批量推送功能,验证每批20条的设置是否生效,并测试推送效果",
+  "activeForm": "优化企业微信批量推送",
+  "status": "completed",
+  "id": "21",
+  "createdAt": 1771685783433,
+  "updatedAt": 1771685877490
+}

@@ -1,0 +1,9 @@
+{
+  "subject": "调研 Benchmark 详细信息",
+  "description": "搜索并整理 MathVista, MathVision, LogicVista, VisuLogic, VLMsAreBiased, VLMsAreBlind, BabyVision, ChartQA, OmniDocBench, DUDE, MMLongBench, TVBench, TempCompass, MotionBench, EgoTempo, SuperGPQA, FrontierSci, XPert Bench, AInstein Bench 等 Benchmark 的详细信息（场景、介绍、特点、时间、团队）。",
+  "activeForm": "正在调研 Benchmark 详细信息",
+  "status": "completed",
+  "id": "2",
+  "createdAt": 1771051344824,
+  "updatedAt": 1771051771576
+}

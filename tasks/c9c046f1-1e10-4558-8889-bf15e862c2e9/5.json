@@ -1,0 +1,9 @@
+{
+  "subject": "检查 n8n 服务状态",
+  "description": "验证 n8n 容器是否正在运行，并测试 API 连接",
+  "activeForm": "检查 n8n 服务状态",
+  "status": "completed",
+  "id": "5",
+  "createdAt": 1771588817449,
+  "updatedAt": 1771588839052
+}

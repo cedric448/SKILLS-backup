@@ -1,0 +1,9 @@
+{
+  "subject": "搜集 OpenAI 兼容的免费 API 服务",
+  "description": "研究并整理当前可用的、OpenAI 兼容的免费 API 服务,包括它们的特点、限制、使用场景等信息",
+  "activeForm": "搜集免费 API 服务信息",
+  "status": "completed",
+  "id": "1",
+  "createdAt": 1772203494916,
+  "updatedAt": 1772203523143
+}

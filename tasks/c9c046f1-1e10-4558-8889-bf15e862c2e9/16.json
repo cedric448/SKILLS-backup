@@ -1,0 +1,9 @@
+{
+  "subject": "测试 AI 筛选功能",
+  "description": "使用真实文章测试 LLM 筛选,验证 JSON 解析和分类功能",
+  "activeForm": "测试 AI 筛选功能",
+  "status": "completed",
+  "id": "16",
+  "createdAt": 1771594588383,
+  "updatedAt": 1771594953463
+}

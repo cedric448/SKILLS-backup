@@ -1,0 +1,9 @@
+{
+  "subject": "创建实施计划",
+  "description": "调用 writing-plans 技能创建详细的实施计划",
+  "activeForm": "正在创建实施计划",
+  "status": "completed",
+  "id": "6",
+  "createdAt": 1771510997597,
+  "updatedAt": 1771512677891
+}

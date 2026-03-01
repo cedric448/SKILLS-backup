@@ -1,0 +1,9 @@
+{
+  "subject": "整理部署和管理脚本",
+  "description": "创建 scripts/ 目录存放所有shell脚本",
+  "activeForm": "创建部署脚本目录",
+  "status": "completed",
+  "id": "18",
+  "createdAt": 1772326703851,
+  "updatedAt": 1772326864840
+}

@@ -1,0 +1,9 @@
+{
+  "subject": "实现 Stream 模式消息转发",
+  "description": "实现 Stream 模式消息转发，包括：\n1. 调用 CodeBuddy HTTP API 并获取流式响应\n2. 将流式响应转换为钉钉消息格式\n3. 实现消息分片发送（钉钉消息长度限制）",
+  "activeForm": "实现 Stream 模式消息转发中",
+  "status": "completed",
+  "id": "3",
+  "createdAt": 1771127669255,
+  "updatedAt": 1771128084978
+}

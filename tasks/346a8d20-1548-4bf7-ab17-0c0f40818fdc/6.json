@@ -1,0 +1,9 @@
+{
+  "subject": "Verify bot.py logic",
+  "description": "Verify the content of bot.py to ensure the reply logic is correct according to user requirements.",
+  "activeForm": "Checking bot.py content",
+  "status": "completed",
+  "id": "6",
+  "createdAt": 1771136562242,
+  "updatedAt": 1771136574495
+}

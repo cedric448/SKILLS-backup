@@ -1,0 +1,9 @@
+{
+  "subject": "Cleanup and Remove Base64 Logic",
+  "description": "Remove unused base64 import and _get_images_base64 method from bot.py",
+  "activeForm": "Cleaning up Base64 logic",
+  "status": "completed",
+  "id": "22",
+  "createdAt": 1771155782197,
+  "updatedAt": 1771155833112
+}

@@ -1,0 +1,9 @@
+{
+  "subject": "脱敏所有敏感信息",
+  "description": "替换以下敏感信息为占位符:\n1. 企业微信 Webhook Key: defd0b35-256b-40ba-a513-c21feb5955a5\n2. 大模型 API Key: 06d56890c91f19135e6d8020e8448a35b31cb9b7cedd7da2842f0616ccadeac4\n3. n8n API Key: n8n_api_77e85106b2f5dea8d104fb2176a4f0fd7f214eb0beff33a40bfc3c8a54ec3b8e481a2cccacfec12e\n4. 今天看啥 API Token: IXhXzdNDnO\n5. 今天看啥 API User: 13167171761@163.com\n6. Flask Secret Key: rss-admin-secret-key-2026\n7. n8n Basic Auth Password: n8n_password_2026",
+  "activeForm": "正在脱敏敏感信息",
+  "status": "completed",
+  "id": "18",
+  "createdAt": 1772269794224,
+  "updatedAt": 1772269986310
+}

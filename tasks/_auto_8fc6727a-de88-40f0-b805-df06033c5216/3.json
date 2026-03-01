@@ -1,0 +1,9 @@
+{
+  "subject": "移动和整理文档文件",
+  "description": "将 IMAGE_SERVER_FIX.md 等文档移动到合适的目录，整理项目根目录",
+  "activeForm": "整理文档文件",
+  "status": "completed",
+  "id": "3",
+  "createdAt": 1772301166568,
+  "updatedAt": 1772301194659
+}

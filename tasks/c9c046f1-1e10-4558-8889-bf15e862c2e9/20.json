@@ -1,0 +1,9 @@
+{
+  "subject": "修复LLM筛选中的未解析文章问题",
+  "description": "修改 llm_filter.py，确保所有文章都能被处理：\n1. 当AI返回的results中缺少某个index时，默认标记为不相关\n2. 改进JSON解析逻辑，处理不完整的响应\n3. 添加更详细的日志输出",
+  "activeForm": "修复LLM筛选逻辑",
+  "status": "completed",
+  "id": "20",
+  "createdAt": 1771683483737,
+  "updatedAt": 1771684574807
+}

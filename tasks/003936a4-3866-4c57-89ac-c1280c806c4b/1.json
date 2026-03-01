@@ -1,0 +1,9 @@
+{
+  "subject": "部署 zlzchat-rss 项目",
+  "description": "使用 Docker Compose 部署 zlzchat-rss 项目，包括 MySQL、Redis 和应用服务",
+  "activeForm": "正在部署 zlzchat-rss 项目",
+  "status": "in_progress",
+  "id": "1",
+  "createdAt": 1771485944387,
+  "updatedAt": 1771485947872
+}

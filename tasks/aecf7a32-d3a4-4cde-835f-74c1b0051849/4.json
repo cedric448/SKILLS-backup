@@ -1,0 +1,9 @@
+{
+  "subject": "使用 Docker 方式安装 zlzchat 服务",
+  "description": "根据官方文档配置 docker-compose.yml 并启动 zlzchat 服务",
+  "activeForm": "正在安装 zlzchat 服务",
+  "status": "pending",
+  "id": "4",
+  "createdAt": 1771471629583,
+  "updatedAt": 1771471629583
+}

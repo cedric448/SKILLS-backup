@@ -1,0 +1,9 @@
+{
+  "subject": "6. 转入执行计划阶段",
+  "description": "调用 writing-plans 技能创建执行计划。",
+  "activeForm": "正在准备执行计划...",
+  "status": "in_progress",
+  "id": "7",
+  "createdAt": 1772202864268,
+  "updatedAt": 1772203240853
+}

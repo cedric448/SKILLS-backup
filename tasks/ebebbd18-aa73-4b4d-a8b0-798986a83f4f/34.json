@@ -1,0 +1,9 @@
+{
+  "subject": "整理 bot.py 消息处理逻辑",
+  "description": "重构 bot.py 中的 process 方法和 _reply_worker 方法，清晰区分三种消息类型的处理逻辑",
+  "activeForm": "整理 bot.py 消息处理逻辑",
+  "status": "completed",
+  "id": "34",
+  "createdAt": 1771160889295,
+  "updatedAt": 1771161287704
+}

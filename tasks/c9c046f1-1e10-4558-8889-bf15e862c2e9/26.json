@@ -1,0 +1,9 @@
+{
+  "subject": "更新README.md - 添加批次索引修复说明",
+  "description": "在README中添加关键修复历史章节,记录批次索引映射Bug的修复",
+  "activeForm": "更新README.md",
+  "status": "completed",
+  "id": "26",
+  "createdAt": 1771687170014,
+  "updatedAt": 1771687436069
+}

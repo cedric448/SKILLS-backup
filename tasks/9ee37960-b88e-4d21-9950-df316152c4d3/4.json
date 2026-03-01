@@ -1,0 +1,9 @@
+{
+  "subject": "分析SaaS公司AI增强的GPU/API场景",
+  "description": "分析已有SaaS产品增加AI功能时对GPU算力和大模型API的需求场景，包括集成方式、成本控制等",
+  "activeForm": "分析SaaS公司AI增强场景",
+  "status": "completed",
+  "id": "4",
+  "createdAt": 1771143149426,
+  "updatedAt": 1771143524787
+}

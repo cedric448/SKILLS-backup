@@ -1,0 +1,9 @@
+{
+  "subject": "实现图片生成检测和调用逻辑",
+  "description": "识别用户消息中的生图指令,调用相应的 CodeBuddy 图片生成模型",
+  "activeForm": "实现生图逻辑",
+  "status": "completed",
+  "id": "3",
+  "createdAt": 1772291506789,
+  "updatedAt": 1772291587096
+}

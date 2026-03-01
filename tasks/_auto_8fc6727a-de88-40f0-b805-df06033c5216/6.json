@@ -1,0 +1,9 @@
+{
+  "subject": "检查 .gitignore 配置",
+  "description": "确保 .env、日志文件、临时文件等敏感或不需要的文件已配置在 .gitignore 中",
+  "activeForm": "检查 .gitignore",
+  "status": "completed",
+  "id": "6",
+  "createdAt": 1772301166579,
+  "updatedAt": 1772301419610
+}

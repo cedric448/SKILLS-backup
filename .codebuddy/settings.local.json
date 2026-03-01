@@ -1,0 +1,10 @@
+{
+  "enabledMcpjsonServers": [],
+  "disabledMcpjsonServers": [
+    "jina-mcp-server",
+    "Trends-hub",
+    "tencent-cloud-portal",
+    "edgeone-pages-mcp-server",
+    "cos-mcp"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "subject": "实现图片管理模块",
+  "description": "实现图片下载和管理功能，保存到本地images目录",
+  "activeForm": "实现图片管理模块",
+  "status": "completed",
+  "id": "2",
+  "createdAt": 1771162731428,
+  "updatedAt": 1771162969946
+}

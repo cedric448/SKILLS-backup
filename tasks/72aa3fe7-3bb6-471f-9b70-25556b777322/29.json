@@ -1,0 +1,9 @@
+{
+  "subject": "重启服务并验证",
+  "description": "重启wechat-rss-pusher服务，手动触发推送验证修复效果",
+  "activeForm": "重启服务并验证",
+  "status": "completed",
+  "id": "29",
+  "createdAt": 1771377314637,
+  "updatedAt": 1771377501364
+}

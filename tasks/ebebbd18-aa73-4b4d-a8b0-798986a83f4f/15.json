@@ -1,0 +1,9 @@
+{
+  "subject": "Debug Task 1: Verify CodeBuddy API with Image Input",
+  "description": "Create a local python script to invoke CodeBuddyClient with a dummy base64 image to verify API connectivity and response.",
+  "activeForm": "Creating Debugging Test Script",
+  "status": "completed",
+  "id": "15",
+  "createdAt": 1771149910834,
+  "updatedAt": 1771155071529
+}

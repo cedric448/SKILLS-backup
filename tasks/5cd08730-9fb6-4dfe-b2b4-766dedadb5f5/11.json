@@ -1,0 +1,9 @@
+{
+  "subject": "Phase 4: 定时任务调度器",
+  "description": "执行Phase 4的任务：\n1. 定时任务调度器 (app/scheduler.py)\n2. 修改主应用集成定时任务 (app/main.py)\n\nWorktree路径: /root/project-wb/todolist/.worktrees/feature/wechat-crawler",
+  "activeForm": "正在执行Phase 4: 定时任务调度器",
+  "status": "completed",
+  "id": "11",
+  "createdAt": 1771516814179,
+  "updatedAt": 1771516886520
+}

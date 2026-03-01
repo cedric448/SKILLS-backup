@@ -1,0 +1,9 @@
+{
+  "subject": "创建环境配置文件",
+  "description": "创建 .env 配置文件并设置必要的环境变量",
+  "activeForm": "创建环境配置文件",
+  "status": "completed",
+  "id": "3",
+  "createdAt": 1771052531525,
+  "updatedAt": 1771053021681
+}

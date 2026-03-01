@@ -1,0 +1,9 @@
+{
+  "subject": "Restart Bot Process",
+  "description": "Kill existing bot process and restart it using start.sh.",
+  "activeForm": "Restarting Bot",
+  "status": "completed",
+  "id": "30",
+  "createdAt": 1771158678290,
+  "updatedAt": 1771158741896
+}

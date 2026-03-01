@@ -1,0 +1,9 @@
+{
+  "subject": "创建账号监控脚本",
+  "description": "创建wewe-rss账号状态监控脚本，自动检测失效账号并提供告警",
+  "activeForm": "创建账号监控脚本",
+  "status": "completed",
+  "id": "1",
+  "createdAt": 1771485515089,
+  "updatedAt": 1771485599384
+}

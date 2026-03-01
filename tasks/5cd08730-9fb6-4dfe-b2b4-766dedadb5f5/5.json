@@ -1,0 +1,9 @@
+{
+  "subject": "编写设计文档",
+  "description": "将确认的设计方案写入 docs/plans/ 目录的设计文档",
+  "activeForm": "正在编写设计文档",
+  "status": "completed",
+  "id": "5",
+  "createdAt": 1771510997595,
+  "updatedAt": 1771512277860
+}

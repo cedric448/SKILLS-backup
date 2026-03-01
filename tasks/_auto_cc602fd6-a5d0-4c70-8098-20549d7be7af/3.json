@@ -1,0 +1,9 @@
+{
+  "subject": "检查WeWe-RSS中的订阅源配置",
+  "description": "查看WeWe-RSS中实际配置的订阅源,确认是否包含所有8个公众号(包括AI范儿和极客公园)",
+  "activeForm": "检查wewe-rss中的订阅源配置ing",
+  "status": "completed",
+  "id": "3",
+  "createdAt": 1771324332014,
+  "updatedAt": 1771324409016
+}

@@ -1,0 +1,9 @@
+{
+  "subject": "实现钉钉主动推送消息",
+  "description": "使用钉钉 robot.send API 实现主动推送机制，在后台任务完成后将结果发送给用户",
+  "activeForm": "实现钉钉主动推送",
+  "status": "completed",
+  "id": "10",
+  "createdAt": 1772263631339,
+  "updatedAt": 1772263786735
+}

@@ -1,0 +1,9 @@
+{
+  "subject": "使用ActionCard格式发送图片",
+  "description": "钉钉Markdown不支持显示图片,需要使用ActionCard或Link消息类型来显示图片预览",
+  "activeForm": "实现钉钉图片卡片发送",
+  "status": "completed",
+  "id": "13",
+  "createdAt": 1772297269276,
+  "updatedAt": 1772297498858
+}

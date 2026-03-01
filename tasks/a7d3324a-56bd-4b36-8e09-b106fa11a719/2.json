@@ -1,0 +1,9 @@
+{
+  "subject": "修复时区设置并使用上海时区",
+  "description": "将微信推送项目的时区统一设置为上海时区（Asia/Shanghai, UTC+8），修复时间格式混乱问题",
+  "activeForm": "修复时区设置并使用上海时区",
+  "status": "completed",
+  "id": "2",
+  "createdAt": 1771391828674,
+  "updatedAt": 1771391926181
+}

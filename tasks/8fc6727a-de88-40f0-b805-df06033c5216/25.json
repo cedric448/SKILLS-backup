@@ -1,0 +1,9 @@
+{
+  "subject": "提交配置到GitHub",
+  "description": "git commit并push到GitHub",
+  "activeForm": "提交到GitHub",
+  "status": "completed",
+  "id": "25",
+  "createdAt": 1772327727850,
+  "updatedAt": 1772327991620
+}

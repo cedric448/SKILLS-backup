@@ -1,0 +1,9 @@
+{
+  "subject": "模拟 20:05 完整推送流程",
+  "description": "执行 auto_push.py 脚本，模拟晚上 20:05 的完整推送流程：RSS 采集 → AI 筛选 → 去重 → 推送企业微信 → 记录数据库，并将所有日志输出到本地日志文件",
+  "activeForm": "正在执行完整推送流程",
+  "status": "completed",
+  "id": "16",
+  "createdAt": 1772121706246,
+  "updatedAt": 1772121980365
+}

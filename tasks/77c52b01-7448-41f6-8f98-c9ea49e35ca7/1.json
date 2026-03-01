@@ -1,0 +1,9 @@
+{
+  "subject": "配置本地无头浏览器",
+  "description": "配置 browser-use 使用本地无头 Chromium 浏览器运行测试，包括：\n1. 检查系统依赖\n2. 安装 Chromium 运行所需的库\n3. 配置无头模式运行\n4. 测试本地浏览器连接",
+  "activeForm": "配置本地无头浏览器中",
+  "status": "completed",
+  "id": "1",
+  "createdAt": 1771070498432,
+  "updatedAt": 1771070832817
+}

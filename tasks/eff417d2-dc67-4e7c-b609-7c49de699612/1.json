@@ -1,0 +1,9 @@
+{
+  "subject": "搜集 Podman 常用命令并生成 Markdown 报告",
+  "description": "搜集 Podman 的常用命令并整理成一份详细的 Markdown 报告。",
+  "activeForm": "正在创建任务列表以搜集 Podman 命令并生成报告",
+  "status": "completed",
+  "id": "1",
+  "createdAt": 1771043654064,
+  "updatedAt": 1771043715906
+}

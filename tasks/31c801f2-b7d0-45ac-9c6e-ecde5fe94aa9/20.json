@@ -1,0 +1,9 @@
+{
+  "subject": "检查昨天推送失败原因",
+  "description": "1. 检查 .env 文件是否存在\n2. 查看昨天 20:05 的日志\n3. 恢复环境变量配置\n4. 测试推送系统",
+  "activeForm": "正在检查推送失败原因",
+  "status": "in_progress",
+  "id": "20",
+  "createdAt": 1772296397525,
+  "updatedAt": 1772296404169
+}

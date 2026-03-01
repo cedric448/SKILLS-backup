@@ -1,0 +1,34 @@
+{
+  "name": "_auto_1384d22c-97d2-4d2c-860c-a1129ad4250e",
+  "description": "Auto-created team for background tasks",
+  "createdAt": 1771485444017,
+  "leadAgentId": "team-lead@_auto_1384d22c-97d2-4d2c-860c-a1129ad4250e",
+  "leadSessionId": "1384d22c-97d2-4d2c-860c-a1129ad4250e",
+  "members": [
+    {
+      "agentId": "team-lead@_auto_1384d22c-97d2-4d2c-860c-a1129ad4250e",
+      "name": "team-lead",
+      "agentType": "team-lead",
+      "joinedAt": 1771485444017,
+      "tmuxPaneId": "",
+      "cwd": "/root/project-wb/wechat",
+      "subscriptions": []
+    },
+    {
+      "agentId": "general-purpose-1@_auto_1384d22c-97d2-4d2c-860c-a1129ad4250e",
+      "name": "general-purpose-1",
+      "agentType": "general-purpose",
+      "model": "lite",
+      "prompt": "将以下内容追加到 /root/.codebuddy/memories/root-project-wb-wechat/decisions.md:\n\n## wewe-rss 账号失效问题诊断 - 2026-02-19\n\n### 问题现象\n1. 定时采集(7:00, 12:00, 19:00)时账号立即失效\n2. 手动点击\"更新全部\"后账号立即失效\n3. 错误信息: WeReadError401, Token失效(-2041)\n\n### 根本原因\n1. **微信读书Token有效期短**: token通常24-48小时后失效,无法自动刷新\n2. **wewe-rss无token刷新机制**: 代码遇到401直接禁用账号,不会尝试刷新\n3. **微信读书API限制**: 通过第三方代理 https://weread.111965.xyz 访问,有风控限制\n4. **项目已停止维护**: GitHub项目于2026-01-19存档为只读\n\n### 技术细节\n- 账号数: 2个(44902100, 930179663)\n- Feed数: 38个公众号\n- 延迟时间: 60秒/个\n- 更新全部总耗时: 38 * 60s = 38分钟\n\n### 解决方案\n1. 短期: 增加账号数量至5-10个,分散添加时间\n2. 中期: 设置账号状态监控和告警\n3. 长期: 考虑迁移到其他RSS方案(如RSSHub)\n\n### 配置文件\n- 数据库: SQLite (官方不推荐生产环境)\n- 定时任务: 0 7,12,19 * * *\n- 部署方式: pnpm源码运行(非Docker)\n",
+      "color": "blue",
+      "joinedAt": 1771485444030,
+      "tmuxPaneId": "in-process",
+      "cwd": "/root/project-wb/wechat",
+      "subscriptions": [
+        "*"
+      ],
+      "backendType": "in-process"
+    }
+  ],
+  "isAutoTeam": true
+}

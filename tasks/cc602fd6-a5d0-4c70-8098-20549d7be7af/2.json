@@ -1,0 +1,9 @@
+{
+  "subject": "搭建本地开发环境",
+  "description": "设置Node.js/Python环境，安装必要的依赖，准备本地部署",
+  "activeForm": "正在搭建本地开发环境",
+  "status": "completed",
+  "id": "2",
+  "createdAt": 1771211024121,
+  "updatedAt": 1771213159829
+}

@@ -1,0 +1,9 @@
+{
+  "subject": "Investigate Log Entries for Text Message",
+  "description": "Check logs for the recent '1+3' text message to see if it was received and why it failed.",
+  "activeForm": "Investigating Log Entries for Text Message",
+  "status": "completed",
+  "id": "29",
+  "createdAt": 1771158559375,
+  "updatedAt": 1771158689211
+}

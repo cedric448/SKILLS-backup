@@ -1,0 +1,9 @@
+{
+  "subject": "整理文件到项目目录",
+  "description": "将/root下的调试脚本移动到项目的scripts目录，处理data文件夹",
+  "activeForm": "整理文件到项目目录",
+  "status": "completed",
+  "id": "33",
+  "createdAt": 1771421722988,
+  "updatedAt": 1771421824287
+}

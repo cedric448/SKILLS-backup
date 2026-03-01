@@ -1,0 +1,9 @@
+{
+  "subject": "检查项目中的敏感信息",
+  "description": "扫描项目文件,识别所有需要脱敏的 token、secret、API key 等敏感信息,包括: n8n API key, 大模型 API key, 企业微信 webhook key, 今天看啥 API credentials 等",
+  "activeForm": "正在检查敏感信息",
+  "status": "completed",
+  "id": "17",
+  "createdAt": 1772269471074,
+  "updatedAt": 1772269784155
+}

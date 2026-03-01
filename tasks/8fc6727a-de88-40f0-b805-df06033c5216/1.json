@@ -1,0 +1,9 @@
+{
+  "subject": "创建新的功能分支",
+  "description": "创建一个新的 git 分支用于开发图片生成功能",
+  "activeForm": "创建功能分支",
+  "status": "completed",
+  "id": "1",
+  "createdAt": 1772291506759,
+  "updatedAt": 1772291536328
+}

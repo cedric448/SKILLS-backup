@@ -1,0 +1,9 @@
+{
+  "subject": "配置 n8n 工作流",
+  "description": "按需求配置 RSS 抓取、大模型筛选、企业微信推送的完整工作流",
+  "activeForm": "配置 n8n 工作流",
+  "status": "completed",
+  "id": "5",
+  "createdAt": 1771562773583,
+  "updatedAt": 1771563038427
+}

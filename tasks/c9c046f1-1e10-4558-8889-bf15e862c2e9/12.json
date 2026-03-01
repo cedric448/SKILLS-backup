@@ -1,0 +1,9 @@
+{
+  "subject": "验证推送结果",
+  "description": "检查企业微信群是否收到推送消息，验证消息格式和内容质量",
+  "activeForm": "验证推送结果",
+  "status": "completed",
+  "id": "12",
+  "createdAt": 1771589566956,
+  "updatedAt": 1771589781822
+}

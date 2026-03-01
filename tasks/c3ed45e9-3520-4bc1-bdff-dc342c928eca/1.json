@@ -1,0 +1,9 @@
+{
+  "subject": "分析 AI 相关文章并分类",
+  "description": "读取并分析 15 篇文章(Index 16-30)，判断其与 AI 的相关性并进行分类。",
+  "activeForm": "分析ing AI 相关文章并分类",
+  "status": "completed",
+  "id": "1",
+  "createdAt": 1772168787315,
+  "updatedAt": 1772168802893
+}

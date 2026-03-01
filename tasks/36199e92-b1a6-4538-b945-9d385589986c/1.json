@@ -1,0 +1,9 @@
+{
+  "subject": "筛选 AI 相关文章内容",
+  "description": "对提供的 15 篇文章（Index 46-60）进行 AI 相关性判断和分类标签分配。",
+  "activeForm": "正在创建文章筛选任务列表",
+  "status": "completed",
+  "id": "1",
+  "createdAt": 1772168867449,
+  "updatedAt": 1772168878905
+}

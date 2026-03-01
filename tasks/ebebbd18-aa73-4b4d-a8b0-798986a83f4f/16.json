@@ -1,0 +1,9 @@
+{
+  "subject": "Refactor: Save Images Locally and Pass Path",
+  "description": "Modify bot.py to save downloaded images to a temp directory and pass the file path in the prompt instead of Base64.",
+  "activeForm": "Updating Bot to Save Images to File",
+  "status": "completed",
+  "id": "16",
+  "createdAt": 1771155058116,
+  "updatedAt": 1771155209357
+}

@@ -1,0 +1,9 @@
+{
+  "subject": "Minimax 公司战略分析报告",
+  "description": "为 Minimax (名之梦) 公司生成一份腾讯云解决方案架构师战略分析报告。\n包括：\n1. 收集公司情报（基本信息、业务概览、技术全景）。\n2. 进行机会点分析和腾讯云产品映射。\n3. 撰写 Markdown 报告 (Minimax.md)。\n4. 生成 PDF 报告 (Minimax.pdf)。",
+  "activeForm": "正在分析 Minimax 公司并准备生成报告",
+  "status": "completed",
+  "id": "1",
+  "createdAt": 1771137664147,
+  "updatedAt": 1771137913371
+}

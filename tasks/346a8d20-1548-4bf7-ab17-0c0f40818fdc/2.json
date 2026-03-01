@@ -1,0 +1,9 @@
+{
+  "subject": "实现钉钉机器人消息接收服务",
+  "description": "实现钉钉机器人消息接收服务，包括：\n1. 创建钉钉机器人 Webhook 处理器\n2. 实现消息解析和验证\n3. 集成 CodeBuddy HTTP API 调用",
+  "activeForm": "实现钉钉机器人消息接收服务中",
+  "status": "completed",
+  "id": "2",
+  "createdAt": 1771127669251,
+  "updatedAt": 1771128081973
+}

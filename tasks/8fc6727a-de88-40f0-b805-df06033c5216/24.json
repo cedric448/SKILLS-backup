@@ -1,0 +1,9 @@
+{
+  "subject": "更新系统Nginx配置",
+  "description": "将新配置部署到/etc/nginx/conf.d/,使生产环境生效",
+  "activeForm": "更新部署配置",
+  "status": "completed",
+  "id": "24",
+  "createdAt": 1772327720558,
+  "updatedAt": 1772327878955
+}

@@ -1,0 +1,9 @@
+{
+  "subject": "检查定时任务配置",
+  "description": "检查cron配置是否正确，确认定时任务触发逻辑",
+  "activeForm": "检查定时任务配置",
+  "status": "completed",
+  "id": "26",
+  "createdAt": 1771377016314,
+  "updatedAt": 1771377088878
+}

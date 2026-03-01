@@ -1,0 +1,9 @@
+{
+  "subject": "创建项目中的Nginx配置目录",
+  "description": "在项目中创建 nginx/ 目录存放配置文件",
+  "activeForm": "创建Nginx配置目录",
+  "status": "completed",
+  "id": "15",
+  "createdAt": 1772326687533,
+  "updatedAt": 1772326752936
+}

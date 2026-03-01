@@ -1,0 +1,9 @@
+{
+  "subject": "追加会话摘要到 context-memory.md",
+  "description": "将提供的会话摘要追加到 /root/.codebuddy/memories/root/context-memory.md 文件中，以保持项目记忆的连续性。",
+  "activeForm": "追加会话摘要到ing context-memory.md",
+  "status": "in_progress",
+  "id": "1",
+  "createdAt": 1772158181242,
+  "updatedAt": 1772158190156
+}

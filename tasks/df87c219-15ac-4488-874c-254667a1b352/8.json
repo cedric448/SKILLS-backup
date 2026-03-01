@@ -1,0 +1,9 @@
+{
+  "subject": "分析现有代码和钉钉 API",
+  "description": "分析当前的消息处理流程，研究钉钉主动推送消息的 API（使用 robot.send），确定实现异步回调的技术方案",
+  "activeForm": "分析代码和 API",
+  "status": "completed",
+  "id": "8",
+  "createdAt": 1772263615639,
+  "updatedAt": 1772263710562
+}

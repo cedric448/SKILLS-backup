@@ -1,0 +1,9 @@
+{
+  "subject": "Task 1: Add Default Prompt for Pure Image Messages",
+  "description": "Modify bot.py to add a default prompt (e.g., '请分析这张图片') when an image message has no text content.",
+  "activeForm": "Implementing Default Prompt for Pure Images",
+  "status": "completed",
+  "id": "23",
+  "createdAt": 1771156767648,
+  "updatedAt": 1771156955329
+}

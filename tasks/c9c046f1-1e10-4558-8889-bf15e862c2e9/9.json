@@ -1,0 +1,9 @@
+{
+  "subject": "手动触发工作流测试",
+  "description": "执行工作流并验证是否成功获取和处理两个公众号的 RSS 文章",
+  "activeForm": "手动触发工作流测试",
+  "status": "completed",
+  "id": "9",
+  "createdAt": 1771588817474,
+  "updatedAt": 1771589016496
+}

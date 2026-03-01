@@ -1,0 +1,9 @@
+{
+  "subject": "查看项目当前结构",
+  "description": "使用 ls 和 tree 命令查看项目目录结构，了解所有文件分布情况",
+  "activeForm": "查看项目结构",
+  "status": "completed",
+  "id": "1",
+  "createdAt": 1772301166544,
+  "updatedAt": 1772301178892
+}

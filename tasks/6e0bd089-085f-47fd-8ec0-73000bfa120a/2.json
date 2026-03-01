@@ -1,0 +1,9 @@
+{
+  "subject": "推送文章到公众号草稿箱",
+  "description": "使用 baoyu-post-to-wechat 技能将文章推送到微信公众号草稿箱",
+  "activeForm": "正在推送到草稿箱",
+  "status": "completed",
+  "id": "2",
+  "createdAt": 1772204896603,
+  "updatedAt": 1772205136375
+}

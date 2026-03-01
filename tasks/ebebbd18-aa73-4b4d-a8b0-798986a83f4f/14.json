@@ -1,0 +1,9 @@
+{
+  "subject": "Investigate Log Entries",
+  "description": "Check for recent log entries related to image or richText messages in dingtalk_bot.log",
+  "activeForm": "Investigating Log Entries",
+  "status": "in_progress",
+  "id": "14",
+  "createdAt": 1771149433863,
+  "updatedAt": 1771149445108
+}

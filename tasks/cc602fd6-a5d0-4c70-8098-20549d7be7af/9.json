@@ -1,0 +1,9 @@
+{
+  "subject": "测试RSS文章抓取",
+  "description": "从WeWe-RSS服务抓取订阅的公众号文章,验证API连接和数据获取",
+  "activeForm": "测试RSS文章抓取",
+  "status": "completed",
+  "id": "9",
+  "createdAt": 1771321660572,
+  "updatedAt": 1771321722495
+}

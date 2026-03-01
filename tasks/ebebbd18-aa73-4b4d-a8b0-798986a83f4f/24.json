@@ -1,0 +1,9 @@
+{
+  "subject": "Add default instruction for pure images",
+  "description": "Implement the default instruction for pure image messages in bot.py",
+  "activeForm": "Creating tasks",
+  "status": "completed",
+  "id": "24",
+  "createdAt": 1771156825839,
+  "updatedAt": 1771156880904
+}

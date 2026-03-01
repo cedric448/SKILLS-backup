@@ -1,0 +1,9 @@
+{
+  "subject": "实现通用重试装饰器",
+  "description": "创建 @retry 装饰器,为 HTTP 请求和数据库操作提供统一的重试机制",
+  "activeForm": "正在添加重试装饰器",
+  "status": "pending",
+  "id": "10",
+  "createdAt": 1771328527102,
+  "updatedAt": 1771328527102
+}

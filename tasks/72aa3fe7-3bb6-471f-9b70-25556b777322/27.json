@@ -1,0 +1,9 @@
+{
+  "subject": "查看最新日志",
+  "description": "查看应用日志，了解定时任务是否触发，是否有错误信息",
+  "activeForm": "查看最新日志",
+  "status": "completed",
+  "id": "27",
+  "createdAt": 1771377022633,
+  "updatedAt": 1771377220256
+}

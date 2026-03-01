@@ -1,0 +1,9 @@
+{
+  "subject": "更新工作流到 n8n",
+  "description": "使用 n8n API 将修改后的工作流配置更新到 n8n 实例",
+  "activeForm": "更新工作流到 n8n",
+  "status": "completed",
+  "id": "8",
+  "createdAt": 1771588817472,
+  "updatedAt": 1771588966862
+}

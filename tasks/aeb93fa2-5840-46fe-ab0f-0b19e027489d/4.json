@@ -1,0 +1,9 @@
+{
+  "subject": "部署 n8n 服务",
+  "description": "使用 Docker Compose 部署 n8n 工作流自动化平台",
+  "activeForm": "部署 n8n 服务",
+  "status": "completed",
+  "id": "4",
+  "createdAt": 1771562773580,
+  "updatedAt": 1771563038424
+}

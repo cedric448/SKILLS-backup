@@ -1,0 +1,9 @@
+{
+  "subject": "配置防火墙开放 8443 端口",
+  "description": "使用 firewall-cmd 开放 8443 和 8081 端口,确保外网可以访问 RSS 管理后台",
+  "activeForm": "配置防火墙开放 8443 端口",
+  "status": "completed",
+  "id": "13",
+  "createdAt": 1771594588356,
+  "updatedAt": 1771594644931
+}

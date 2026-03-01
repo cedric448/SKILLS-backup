@@ -1,0 +1,9 @@
+{
+  "subject": "测试验证重构结果",
+  "description": "手动执行脚本测试,验证 API 调用、数据库操作、推送功能是否正常",
+  "activeForm": "测试验证重构结果",
+  "status": "completed",
+  "id": "11",
+  "createdAt": 1772117580322,
+  "updatedAt": 1772118088398
+}

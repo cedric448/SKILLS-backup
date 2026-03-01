@@ -1,0 +1,9 @@
+{
+  "subject": "Fix `_get_image_download_url` implementation in `bot.py`",
+  "description": "Modify `_get_image_download_url` in `bot.py` to use direct `super()` call with `try-except` block as requested.",
+  "activeForm": "Modifying `_get_image_download_url` implementation in `bot.py`",
+  "status": "completed",
+  "id": "12",
+  "createdAt": 1771148089876,
+  "updatedAt": 1771148343587
+}

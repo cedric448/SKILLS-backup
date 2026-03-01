@@ -1,0 +1,9 @@
+{
+  "subject": "检查服务运行状态",
+  "description": "检查wechat-rss-pusher服务是否正在运行，查看进程和日志",
+  "activeForm": "检查服务运行状态",
+  "status": "completed",
+  "id": "25",
+  "createdAt": 1771377010287,
+  "updatedAt": 1771377045191
+}

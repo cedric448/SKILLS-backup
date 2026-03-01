@@ -1,0 +1,9 @@
+{
+  "subject": "重新抓取所有订阅源数据",
+  "description": "清空数据库并重新抓取所有8个公众号的最新内容",
+  "activeForm": "重新抓取所有订阅源数据ing",
+  "status": "completed",
+  "id": "5",
+  "createdAt": 1771324345023,
+  "updatedAt": 1771324813724
+}

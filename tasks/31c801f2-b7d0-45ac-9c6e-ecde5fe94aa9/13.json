@@ -1,0 +1,9 @@
+{
+  "subject": "更新数据库现有记录时间为本地时间",
+  "description": "将所有现有记录的 push_time 增加 8 小时,从 UTC 转换为 Asia/Shanghai 时间",
+  "activeForm": "更新数据库现有记录时间",
+  "status": "completed",
+  "id": "13",
+  "createdAt": 1772120260224,
+  "updatedAt": 1772120322984
+}

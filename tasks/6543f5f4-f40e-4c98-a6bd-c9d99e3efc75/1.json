@@ -1,0 +1,9 @@
+{
+  "subject": "分析本地生图接口可用性",
+  "description": "检查项目中是否有可用的图片生成接口,了解其调用方式和参数",
+  "activeForm": "分析本地生图接口",
+  "status": "completed",
+  "id": "1",
+  "createdAt": 1772205902874,
+  "updatedAt": 1772205995896
+}

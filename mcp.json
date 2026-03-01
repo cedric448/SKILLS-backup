@@ -1,0 +1,45 @@
+{
+  "mcpServers": {
+    "jina-mcp-server": {
+      "command": "npx",
+      "args": [
+        "mcp-remote",
+        "https://mcp.jina.ai/sse",
+        "--header",
+        "Authorization: Bearer jina_093574a4a1a84f9292b0f9b9facea7848Aoy_ZR8-a3Eg1zfJHRNj2dX5Qf-"
+      ],
+      "type": "stdio"
+    },
+      "Trends-hub": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@cloudbase/mcp-transformer@1.0.0-beta.14",
+        "streamableToStdio",
+        "--url=https://cedricbwang-6gaeksdd23caf0d8.api.tcloudbasegateway.com/v1/cloudrun/mcp-trends-hub-6po6te/messages",
+        "--token=eyJhbGciOiJSUzI1NiIsImtpZCI6IjlkMWRjMzFlLWI0ZDAtNDQ4Yi1hNzZmLWIwY2M2M2Q4MTQ5OCJ9.eyJhdWQiOiJjZWRyaWNid2FuZy02Z2Fla3NkZDIzY2FmMGQ4IiwiZXhwIjoyNTM0MDIzMDA3OTksImlhdCI6MTc2MDYyOTM0MCwiYXRfaGFzaCI6InM3UWp1cXFtRWZDbVBsSlVBR1F5RmciLCJwcm9qZWN0X2lkIjoiY2VkcmljYndhbmctNmdhZWtzZGQyM2NhZjBkOCIsIm1ldGEiOnsicGxhdGZvcm0iOiJBcGlLZXkifSwiYWRtaW5pc3RyYXRvcl9pZCI6IjE5Nzg4NDYxMTY1MjU1NzIwOTgiLCJ1c2VyX3R5cGUiOiIifQ.VpTGWV1PAKv_x8o9jzuauwF5QcedEj3DQ2wtOO_sfmHnBpQ6ohXl4VyF3ZXiWqinJojn0hBexNdLkH4qfUAgHvuyzF4CCKX07iKJMKr2UMdvPNk70CKb1sTn6XyoL_o6FGuKptsP5WrxXMBEaoVSW-JQIpIvYhfs4hBMN_OGF99epx9CKYW9-H_FW_Z22wJxVO71kbBC4FbashYVuwL0eIS_NL5TfXmHA7ja4LbEcUPZNP6_vE6Vm-kj5v8Gd7djNCo3jQ02JlGiyGmK_wb8Hgf2IkFlWwmDAiCiHL7UU6ZBiqK-l_fGK3WOPz3uzqJPrp3tQuR7Nd-npaBp54vPrg"
+      ],
+       "type": "stdio"
+    },
+      "tencent-cloud-portal": {
+      "transportType": "streamable-http",
+      "url": "http://portal-mcp-server.woa.com/mcp"
+    },
+    "edgeone-pages-mcp-server": {
+      "timeout": 600,
+      "command": "npx",
+      "args": ["edgeone-pages-mcp-fullstack@latest"]
+    },
+      "cos-mcp": {
+      "command": "npx",
+      "args": [
+        "cos-mcp",
+        "--Region=ap-shanghai",
+        "--Bucket=cedricbwang-mcp-1258272081",
+        "--SecretId=YOUR_SECRET_ID_HERE",
+        "--SecretKey=YOUR_SECRET_KEY_HERE",
+        "--DatasetName=yourDatasetname"
+      ]
+    }
+  }
+}

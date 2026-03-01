@@ -1,0 +1,9 @@
+{
+  "subject": "制定重构计划",
+  "description": "基于发现的问题,制定详细的重构策略和步骤,包括架构优化、代码分层、错误处理等方面",
+  "activeForm": "正在制定重构计划",
+  "status": "completed",
+  "id": "3",
+  "createdAt": 1771328332762,
+  "updatedAt": 1771328559582
+}

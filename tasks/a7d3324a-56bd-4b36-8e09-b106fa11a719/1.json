@@ -1,0 +1,13 @@
+{
+  "subject": "保存排查结果到记忆系统",
+  "description": "将wechat-rss-pusher项目13点未推送问题的排查结果保存到记忆系统",
+  "activeForm": "保存排查结果到记忆系统",
+  "status": "pending",
+  "metadata": {
+    "type": "memory_save",
+    "file": "/root/.codebuddy/memories/root/wechat-push-investigation.md"
+  },
+  "id": "1",
+  "createdAt": 1771391631024,
+  "updatedAt": 1771391631024
+}

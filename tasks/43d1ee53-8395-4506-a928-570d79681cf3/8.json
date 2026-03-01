@@ -1,0 +1,9 @@
+{
+  "subject": "修复 HTML 渲染问题",
+  "description": "移除 Babel 依赖并优化 CDN 加载，确保 HTML 在本地环境下能百分之百成功运行。",
+  "activeForm": "正在生成增强兼容版的 HTML 仪表盘",
+  "status": "completed",
+  "id": "8",
+  "createdAt": 1771045589028,
+  "updatedAt": 1771045653285
+}

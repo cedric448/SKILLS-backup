@@ -1,0 +1,9 @@
+{
+  "subject": "实现图片保存和钉钉回传功能",
+  "description": "将生成的图片保存到 imagegen 目录,并通过钉钉 API 发送给用户",
+  "activeForm": "实现图片回传",
+  "status": "completed",
+  "id": "4",
+  "createdAt": 1772291506791,
+  "updatedAt": 1772291679410
+}

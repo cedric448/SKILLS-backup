@@ -1,0 +1,9 @@
+{
+  "subject": "提取并集中管理常量",
+  "description": "创建 constants.py 和 constants.ts,将所有魔法数字 (超时、批次大小、重试次数等) 集中管理",
+  "activeForm": "正在提取常量配置",
+  "status": "pending",
+  "id": "8",
+  "createdAt": 1771328527086,
+  "updatedAt": 1771328527086
+}

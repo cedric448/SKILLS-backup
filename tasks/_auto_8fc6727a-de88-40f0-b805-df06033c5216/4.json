@@ -1,0 +1,9 @@
+{
+  "subject": "清理临时文件和测试脚本",
+  "description": "删除或移动 /tmp/ 下的测试脚本，清理不需要的临时文件",
+  "activeForm": "清理临时文件",
+  "status": "completed",
+  "id": "4",
+  "createdAt": 1772301166574,
+  "updatedAt": 1772301347149
+}

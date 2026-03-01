@@ -1,0 +1,9 @@
+{
+  "subject": "检查现有 wechat 服务的结构",
+  "description": "查看 /root/project-wb/wechat/ 目录下的 LLM API 过滤和企业微信推送服务的实现",
+  "activeForm": "正在检查现有 wechat 服务结构",
+  "status": "in_progress",
+  "id": "2",
+  "createdAt": 1771471629568,
+  "updatedAt": 1771471676612
+}

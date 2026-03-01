@@ -1,0 +1,9 @@
+{
+  "subject": "启动机器人并验证",
+  "description": "启动机器人并在钉钉中测试三种消息类型：纯文字、文字+图片、纯图片",
+  "activeForm": "启动机器人并验证",
+  "status": "in_progress",
+  "id": "37",
+  "createdAt": 1771160917866,
+  "updatedAt": 1771161501125
+}

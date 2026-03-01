@@ -1,0 +1,9 @@
+{
+  "subject": "Task 1: Create Image Storage Utility",
+  "description": "Implement _save_images_locally in bot.py to download and save images to a temp directory.",
+  "activeForm": "Creating Image Storage Utility",
+  "status": "completed",
+  "id": "17",
+  "createdAt": 1771155241054,
+  "updatedAt": 1771155490909
+}

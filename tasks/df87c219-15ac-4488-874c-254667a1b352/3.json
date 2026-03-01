@@ -1,0 +1,9 @@
+{
+  "subject": "实现Codebuddy API客户端",
+  "description": "实现调用Codebuddy HTTP API的客户端，支持文字和图片处理",
+  "activeForm": "实现Codebuddy客户端",
+  "status": "completed",
+  "id": "3",
+  "createdAt": 1771162736478,
+  "updatedAt": 1771163045844
+}

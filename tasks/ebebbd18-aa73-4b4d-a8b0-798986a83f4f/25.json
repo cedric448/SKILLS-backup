@@ -1,0 +1,9 @@
+{
+  "subject": "Debug Task 2: Reproduce 500 Error with Local File Path",
+  "description": "Create a script to manually call CodeBuddyClient with a local file path from temp_images to reproduce the 500 error.",
+  "activeForm": "Creating Manual Test Script",
+  "status": "completed",
+  "id": "25",
+  "createdAt": 1771157374241,
+  "updatedAt": 1771157572596
+}

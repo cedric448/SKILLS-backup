@@ -1,0 +1,9 @@
+{
+  "subject": "优化 llm_filter.py 模块",
+  "description": "对齐参考文档:改进错误处理、日志格式、读取 keywords.json 配置、优化提示词构建",
+  "activeForm": "优化 llm_filter.py 模块",
+  "status": "completed",
+  "id": "8",
+  "createdAt": 1772117536922,
+  "updatedAt": 1772117683266
+}

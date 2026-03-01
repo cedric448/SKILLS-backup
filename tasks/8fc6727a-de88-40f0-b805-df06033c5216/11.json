@@ -1,0 +1,9 @@
+{
+  "subject": "修复API调用超时导致的错误提示",
+  "description": "图片生成成功后,又出现了120秒超时错误,需要优化异常处理逻辑,避免成功后又显示失败消息",
+  "activeForm": "修复超时错误",
+  "status": "completed",
+  "id": "11",
+  "createdAt": 1772293754092,
+  "updatedAt": 1772293893187
+}

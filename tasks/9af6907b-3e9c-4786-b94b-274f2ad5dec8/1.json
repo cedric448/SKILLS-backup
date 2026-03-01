@@ -1,0 +1,9 @@
+{
+  "subject": "扩写故事并推送到公众号草稿箱",
+  "description": "根据用户提供的故事扩写公众号文章，并推送到草稿箱。",
+  "activeForm": "正在推送到微信公众号草稿箱",
+  "status": "completed",
+  "id": "1",
+  "createdAt": 1772127322039,
+  "updatedAt": 1772127794309
+}

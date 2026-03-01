@@ -1,0 +1,9 @@
+{
+  "subject": "检查RSS去重逻辑和数据库比对机制",
+  "description": "审查去重判断逻辑,确保已推送的文章不会重复推送,包括哈希生成、数据库查询、标记机制等",
+  "activeForm": "检查RSS去重逻辑",
+  "status": "completed",
+  "id": "23",
+  "createdAt": 1771686649112,
+  "updatedAt": 1771686876931
+}

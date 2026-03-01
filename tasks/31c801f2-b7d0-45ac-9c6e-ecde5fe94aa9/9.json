@@ -1,0 +1,9 @@
+{
+  "subject": "优化 wechat_pusher.py 模块",
+  "description": "对齐参考文档:改进消息格式、分类标签展示、限流处理、错误处理",
+  "activeForm": "优化 wechat_pusher.py 模块",
+  "status": "completed",
+  "id": "9",
+  "createdAt": 1772117543706,
+  "updatedAt": 1772117777901
+}

@@ -1,0 +1,9 @@
+{
+  "subject": "撰写 Claude Code Rewind 功能科普文章",
+  "description": "根据文档信息和用户的极客 PM 叙事风格,撰写一篇 3000 字以内的公众号文章",
+  "activeForm": "正在撰写科普文章",
+  "status": "completed",
+  "id": "1",
+  "createdAt": 1772204896579,
+  "updatedAt": 1772204984766
+}

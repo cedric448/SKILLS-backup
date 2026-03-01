@@ -1,0 +1,9 @@
+{
+  "subject": "添加公众号搜索功能",
+  "description": "1. 添加公众号搜索API端点\n2. 在前端添加搜索公众号的弹窗\n3. 改进微信读书服务，添加搜索功能",
+  "activeForm": "添加公众号搜索功能",
+  "status": "completed",
+  "id": "14",
+  "createdAt": 1771518245850,
+  "updatedAt": 1771518371448
+}

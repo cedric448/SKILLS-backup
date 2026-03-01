@@ -1,0 +1,9 @@
+{
+  "subject": "撰写公众号文章内容",
+  "description": "基于搜索到的信息,撰写一篇介绍 OpenClaw Skills 的公众号文章,包含至少 5 个 Skills 的详细介绍、使用场景和安装指导。",
+  "activeForm": "正在撰写公众号文章",
+  "status": "completed",
+  "id": "2",
+  "createdAt": 1772123314672,
+  "updatedAt": 1772123398333
+}

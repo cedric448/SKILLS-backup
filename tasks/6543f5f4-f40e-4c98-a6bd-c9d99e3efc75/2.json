@@ -1,0 +1,9 @@
+{
+  "subject": "设计生图功能集成方案",
+  "description": "设计如何在 baoyu-post-to-wechat 技能中集成生图功能,包括触发时机、参数传递等",
+  "activeForm": "设计生图集成方案",
+  "status": "completed",
+  "id": "2",
+  "createdAt": 1772205902884,
+  "updatedAt": 1772206021589
+}

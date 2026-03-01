@@ -1,0 +1,10 @@
+[
+  {
+    "from": "general-purpose-1",
+    "text": "已完成版本回滚决策的记录保存。版本 8ceec9e 的所有关键信息已记录到 decisions.md,包括功能对比、用户反馈和优化建议。",
+    "summary": "完成版本回滚决策信息保存",
+    "timestamp": "2026-02-28T17:29:15.853Z",
+    "color": "blue",
+    "read": true
+  }
+]

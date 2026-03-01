@@ -1,0 +1,9 @@
+{
+  "subject": "探讨TIONE GPU推理优化方向",
+  "description": "围绕如何让TIONE平台帮助客户更好地使用GPU进行推理，探讨可能的工程化能力和产品特性",
+  "activeForm": "探讨TIONE GPU推理优化方向",
+  "status": "completed",
+  "id": "5",
+  "createdAt": 1771143528271,
+  "updatedAt": 1771144570357
+}

@@ -1,0 +1,9 @@
+{
+  "subject": "实现并行LLM调用",
+  "description": "在 content_filter.py 中添加批量并行筛选方法，使用 ThreadPoolExecutor 或 asyncio 实现并发调用",
+  "activeForm": "实现并行LLM调用",
+  "status": "completed",
+  "id": "22",
+  "createdAt": 1771347675201,
+  "updatedAt": 1771347895863
+}

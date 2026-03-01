@@ -1,0 +1,9 @@
+{
+  "subject": "修复时间段逻辑",
+  "description": "修复 time_slot_manager.py 中的时间段计算逻辑，确保每次推送都从上一个推送点开始计算",
+  "activeForm": "修复时间段逻辑",
+  "status": "completed",
+  "id": "28",
+  "createdAt": 1771377227870,
+  "updatedAt": 1771377306909
+}

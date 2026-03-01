@@ -1,0 +1,9 @@
+{
+  "subject": "检查项目配置和依赖",
+  "description": "检查 EXTEND.md 和 markdown-to-html 技能是否存在",
+  "activeForm": "检查项目配置",
+  "status": "completed",
+  "id": "1",
+  "createdAt": 1772126290961,
+  "updatedAt": 1772126444812
+}

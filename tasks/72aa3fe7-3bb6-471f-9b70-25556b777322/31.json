@@ -1,0 +1,9 @@
+{
+  "subject": "检查/root下的文件",
+  "description": "查找/root目录下的data文件夹和Python脚本，确认需要迁移的内容",
+  "activeForm": "检查/root下的文件",
+  "status": "completed",
+  "id": "31",
+  "createdAt": 1771421593144,
+  "updatedAt": 1771421657163
+}

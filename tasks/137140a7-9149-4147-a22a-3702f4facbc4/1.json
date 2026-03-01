@@ -1,0 +1,9 @@
+{
+  "subject": "创建 aria2 配置文件",
+  "description": "创建 aria2 配置文件 /etc/aria2/aria2.conf，包含基本的下载设置、RPC 配置、日志设置等",
+  "activeForm": "创建 aria2 配置文件中",
+  "status": "completed",
+  "id": "1",
+  "createdAt": 1771080739457,
+  "updatedAt": 1771080884166
+}

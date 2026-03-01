@@ -1,0 +1,9 @@
+{
+  "subject": "重构时间段推送逻辑",
+  "description": "将重复的时间段判断逻辑提取为独立的 TimeSlotManager 类,消除代码重复",
+  "activeForm": "正在重构时间段逻辑",
+  "status": "pending",
+  "id": "9",
+  "createdAt": 1771328527096,
+  "updatedAt": 1771328527096
+}

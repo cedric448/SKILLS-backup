@@ -1,0 +1,9 @@
+{
+  "subject": "生成 MCP 总结报告",
+  "description": "根据提取的 PDF 内容，编写包含核心观点和项目案例的 Markdown 总结报告。",
+  "activeForm": "清理临时文件",
+  "status": "completed",
+  "id": "2",
+  "createdAt": 1771076538988,
+  "updatedAt": 1771077050705
+}

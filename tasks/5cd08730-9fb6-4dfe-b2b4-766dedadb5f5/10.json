@@ -1,0 +1,9 @@
+{
+  "subject": "Phase 3: 核心服务实现",
+  "description": "执行Phase 3的4个任务：\n1. 微信读书抓取服务 (app/services/wechat_read_service.py)\n2. LLM筛选服务 (app/services/llm_filter_service.py)\n3. 企业微信推送服务 (app/services/wecom_service.py)\n4. 抓取编排服务 (app/services/fetch_service.py)\n\nWorktree路径: /root/project-wb/todolist/.worktrees/feature/wechat-crawler",
+  "activeForm": "正在执行Phase 3: 核心服务实现",
+  "status": "completed",
+  "id": "10",
+  "createdAt": 1771516574881,
+  "updatedAt": 1771516679289
+}

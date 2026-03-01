@@ -1,0 +1,9 @@
+{
+  "subject": "分离调度器的业务逻辑",
+  "description": "将 scheduler.py 中的业务逻辑 (获取、推送) 移动到独立的 service 层,保持调度器只负责任务编排",
+  "activeForm": "正在分离业务逻辑",
+  "status": "pending",
+  "id": "11",
+  "createdAt": 1771328527107,
+  "updatedAt": 1771328527107
+}

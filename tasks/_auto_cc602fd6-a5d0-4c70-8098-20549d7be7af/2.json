@@ -1,0 +1,9 @@
+{
+  "subject": "增强文章去重机制",
+  "description": "基于文章唯一ID和推送历史,确保同一篇文章不会被重复推送",
+  "activeForm": "增强去重机制",
+  "status": "completed",
+  "id": "2",
+  "createdAt": 1771322244888,
+  "updatedAt": 1771322984312
+}

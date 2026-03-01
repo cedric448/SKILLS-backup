@@ -1,0 +1,9 @@
+{
+  "subject": "Debug Task 3.1: Re-run Pure Image Test Script",
+  "description": "The pure image test script output was truncated. Re-running to see the result.",
+  "activeForm": "Checking Test Output",
+  "status": "completed",
+  "id": "28",
+  "createdAt": 1771157946118,
+  "updatedAt": 1771158579659
+}

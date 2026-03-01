@@ -1,0 +1,9 @@
+{
+  "subject": "Update _reply_worker to Use Paths",
+  "description": "Update _reply_worker in bot.py to save images locally and pass their paths in the content to CodeBuddy, instead of passing base64 images.",
+  "activeForm": "Updating _reply_worker to use local image paths",
+  "status": "completed",
+  "id": "21",
+  "createdAt": 1771155544621,
+  "updatedAt": 1771155677111
+}

@@ -1,0 +1,34 @@
+{
+  "name": "_auto_df87c219-15ac-4488-874c-254667a1b352",
+  "description": "Auto-created team for background tasks",
+  "createdAt": 1772268784811,
+  "leadAgentId": "team-lead@_auto_df87c219-15ac-4488-874c-254667a1b352",
+  "leadSessionId": "df87c219-15ac-4488-874c-254667a1b352",
+  "members": [
+    {
+      "agentId": "team-lead@_auto_df87c219-15ac-4488-874c-254667a1b352",
+      "name": "team-lead",
+      "agentType": "team-lead",
+      "joinedAt": 1772268784811,
+      "tmuxPaneId": "",
+      "cwd": "/root/project-wb/dingtalk_bot",
+      "subscriptions": []
+    },
+    {
+      "agentId": "general-purpose-1@_auto_df87c219-15ac-4488-874c-254667a1b352",
+      "name": "general-purpose-1",
+      "agentType": "general-purpose",
+      "model": "lite",
+      "prompt": "将以下配置更改追加到 /root/.codebuddy/memories/root-project-wb-dingtalk_bot/context-memory.md:\n\n## 会话摘要 - 2026-02-28 16:52\n\n### 主要任务\n- 修改钉钉机器人默认工作目录从 `/root/project-wb` 改为 `/root/project-wb/bot-workspace`\n- 从 GitHub 历史中彻底删除泄露的 .env 文件\n\n### 配置更改\n**钉钉机器人工作目录配置** (`/root/project-wb/dingtalk_bot/`)：\n- `.env` 文件：`CODEBUDDY_ADD_DIR=/root/project-wb/bot-workspace`\n- `config.py` 文件：默认值也改为 `/root/project-wb/bot-workspace`\n- 服务已重启，配置已生效\n\n### 安全处理\n- 使用 `git filter-branch` 从所有提交历史中删除 .env 文件\n- 强制推送到 GitHub 覆盖远程历史\n- 用户需要轮换：钉钉 Client Secret 和 CodeBuddy API Token\n\n### 服务状态\n- 钉钉机器人进程 PID: 816947\n- 日志文件：`/root/project-wb/dingtalk_bot/logs/bot.log`\n- 工作目录：`/root/project-wb/bot-workspace`\n\n---\n",
+      "color": "blue",
+      "joinedAt": 1772268784814,
+      "tmuxPaneId": "in-process",
+      "cwd": "/root/project-wb/dingtalk_bot",
+      "subscriptions": [
+        "*"
+      ],
+      "backendType": "in-process"
+    }
+  ],
+  "isAutoTeam": true
+}

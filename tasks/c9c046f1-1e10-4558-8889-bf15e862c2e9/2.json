@@ -1,0 +1,9 @@
+{
+  "subject": "读取并修改工作流配置",
+  "description": "读取 n8n-workflows/rss-ai-filter-workflow.json，将 mock RSS 地址替换为两个真实公众号的 RSS 地址",
+  "activeForm": "修改工作流配置",
+  "status": "completed",
+  "id": "2",
+  "createdAt": 1771588732844,
+  "updatedAt": 1771589028739
+}

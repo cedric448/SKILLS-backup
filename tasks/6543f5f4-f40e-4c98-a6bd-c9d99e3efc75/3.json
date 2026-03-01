@@ -1,0 +1,9 @@
+{
+  "subject": "创建生图脚本",
+  "description": "编写调用本地生图接口的 TypeScript 脚本,支持根据标题生成匹配的图片",
+  "activeForm": "创建生图脚本",
+  "status": "completed",
+  "id": "3",
+  "createdAt": 1772205902892,
+  "updatedAt": 1772206105122
+}

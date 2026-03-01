@@ -1,0 +1,9 @@
+{
+  "subject": "生成 Minimax 分析报告",
+  "description": "整合所有收集的信息，生成包含执行摘要、企业情报、技术全景、机会分析、腾讯云解决方案矩阵和拜访策略的完整分析报告（Markdown 和 PDF 格式）",
+  "activeForm": "正在生成 Minimax 分析报告",
+  "status": "completed",
+  "id": "4",
+  "createdAt": 1771134574806,
+  "updatedAt": 1771134768889
+}

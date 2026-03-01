@@ -1,0 +1,9 @@
+{
+  "subject": "推送文章到公众号草稿箱",
+  "description": "使用 baoyu-post-to-wechat 和 baoyu-markdown-to-html Skills 将文章推送到微信公众号草稿箱。",
+  "activeForm": "正在推送到公众号",
+  "status": "completed",
+  "id": "4",
+  "createdAt": 1772123314685,
+  "updatedAt": 1772123610150
+}

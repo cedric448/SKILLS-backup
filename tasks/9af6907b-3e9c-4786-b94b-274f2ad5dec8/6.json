@@ -1,0 +1,9 @@
+{
+  "subject": "转换文章为 HTML 并推送到公众号",
+  "description": "使用 baoyu-markdown-to-html 转换为 HTML，然后通过 baoyu-post-to-wechat 推送到草稿箱。",
+  "activeForm": "正在转换 Markdown 为 HTML",
+  "status": "completed",
+  "id": "6",
+  "createdAt": 1772200704341,
+  "updatedAt": 1772200844989
+}

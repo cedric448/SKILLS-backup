@@ -1,0 +1,9 @@
+{
+  "subject": "为核心模块添加单元测试",
+  "description": "为 database.py, wechat_pusher.py, rss_fetcher.py 编写单元测试,覆盖核心功能",
+  "activeForm": "正在编写单元测试",
+  "status": "pending",
+  "id": "18",
+  "createdAt": 1771328553243,
+  "updatedAt": 1771328553243
+}

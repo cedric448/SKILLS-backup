@@ -1,0 +1,9 @@
+{
+  "subject": "生成 PAI 可视化 Dashboard",
+  "description": "根据 PAI 技术分析报告，利用 Ant Design 5.x 库创建一个比例为 16:9 的 React 可视化页面。包含核心指标、架构展示和组件分布图表。",
+  "activeForm": "正在使用 Ant Design 生成 16:9 可视化仪表盘",
+  "status": "completed",
+  "id": "6",
+  "createdAt": 1771045069066,
+  "updatedAt": 1771045101709
+}

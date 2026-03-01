@@ -1,0 +1,9 @@
+{
+  "subject": "更新技术文档",
+  "description": "更新 README.md 和其他技术文档，添加以下内容：\n1. 时间戳使用说明（published_at vs created_at）\n2. 推送逻辑说明（基于文章发布时间）\n3. 时区配置说明\n4. 更新最后更新时间",
+  "activeForm": "更新技术文档",
+  "status": "completed",
+  "id": "2",
+  "createdAt": 1771394479868,
+  "updatedAt": 1771394712525
+}

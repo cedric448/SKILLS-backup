@@ -1,0 +1,9 @@
+{
+  "subject": "设计TIONE多维调度能力",
+  "description": "整合时间维度弹性、跨云混合调度、异构芯片调度三个维度，设计TIONE的调度产品能力",
+  "activeForm": "设计TIONE多维调度能力",
+  "status": "completed",
+  "id": "7",
+  "createdAt": 1771143785208,
+  "updatedAt": 1771143989009
+}

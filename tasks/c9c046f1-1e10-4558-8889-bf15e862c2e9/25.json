@@ -1,0 +1,9 @@
+{
+  "subject": "创建问题修复文档",
+  "description": "创建docs/问题修复记录.md,记录批次索引Bug、诊断过程、修复方案和测试结果",
+  "activeForm": "创建问题修复文档",
+  "status": "completed",
+  "id": "25",
+  "createdAt": 1771687170012,
+  "updatedAt": 1771687367606
+}

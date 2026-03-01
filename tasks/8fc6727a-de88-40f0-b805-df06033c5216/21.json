@@ -1,0 +1,9 @@
+{
+  "subject": "读取当前Nginx配置",
+  "description": "读取项目中的Nginx配置文件,了解当前配置",
+  "activeForm": "读取Nginx配置",
+  "status": "completed",
+  "id": "21",
+  "createdAt": 1772327695581,
+  "updatedAt": 1772327749248
+}

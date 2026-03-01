@@ -1,0 +1,9 @@
+{
+  "subject": "Clean Restart Bot",
+  "description": "Kill all python bot processes and restart the bot.",
+  "activeForm": "Performing Clean Restart",
+  "status": "completed",
+  "id": "32",
+  "createdAt": 1771160024329,
+  "updatedAt": 1771160137909
+}

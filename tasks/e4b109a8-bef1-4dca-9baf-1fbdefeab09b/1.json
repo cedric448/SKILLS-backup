@@ -1,0 +1,9 @@
+{
+  "subject": "创建任务执行历史记录",
+  "description": "将用户执行过的所有任务记录到记忆系统，包括历史命令和项目信息",
+  "activeForm": "正在创建任务执行历史记录",
+  "status": "completed",
+  "id": "1",
+  "createdAt": 1771215136398,
+  "updatedAt": 1771215178819
+}

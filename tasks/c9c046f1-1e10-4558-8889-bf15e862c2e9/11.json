@@ -1,0 +1,9 @@
+{
+  "subject": "手动触发测试执行",
+  "description": "通过 n8n UI 或 API 手动触发工作流，验证完整的推送流程",
+  "activeForm": "手动触发测试执行",
+  "status": "completed",
+  "id": "11",
+  "createdAt": 1771589559496,
+  "updatedAt": 1771589745859
+}

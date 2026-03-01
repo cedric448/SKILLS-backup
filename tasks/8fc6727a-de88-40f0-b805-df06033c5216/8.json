@@ -1,0 +1,9 @@
+{
+  "subject": "修改代码使用图片 URL",
+  "description": "更新 bot.py 代码,使用 HTTP 服务器的 URL 发送图片",
+  "activeForm": "修改代码使用图片 URL",
+  "status": "completed",
+  "id": "8",
+  "createdAt": 1772293069576,
+  "updatedAt": 1772293370888
+}

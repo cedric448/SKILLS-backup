@@ -1,0 +1,9 @@
+{
+  "subject": "发布到微信公众号",
+  "description": "使用API将文章发布到微信公众号草稿箱",
+  "activeForm": "发布文章到微信",
+  "status": "in_progress",
+  "id": "4",
+  "createdAt": 1772126728691,
+  "updatedAt": 1772126735464
+}

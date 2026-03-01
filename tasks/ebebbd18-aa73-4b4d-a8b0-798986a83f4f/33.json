@@ -1,0 +1,9 @@
+{
+  "subject": "创建消息类型测试用例",
+  "description": "创建 tests/test_message_types.py 测试文件，测试三种消息类型的处理：纯文字、文字+图片、纯图片",
+  "activeForm": "创建消息类型测试用例",
+  "status": "completed",
+  "id": "33",
+  "createdAt": 1771160883664,
+  "updatedAt": 1771161200552
+}

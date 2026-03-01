@@ -1,0 +1,9 @@
+{
+  "subject": "更新所有配置文件",
+  "description": "更新以下配置文件，确保所有时间筛选都使用 published_at：\n1. .env - 当前环境配置\n2. .env.example - 示例配置\n3. .env.docker.example - Docker示例配置\n4. docker-compose.yml - Docker编排配置\n5. Dockerfile - Docker镜像配置\n\n需要确保：\n- 时区设置为 Asia/Shanghai\n- 所有时间相关配置正确\n- 配置参数保持一致",
+  "activeForm": "更新所有配置文件",
+  "status": "completed",
+  "id": "1",
+  "createdAt": 1771394479865,
+  "updatedAt": 1771394708373
+}

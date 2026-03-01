@@ -1,0 +1,9 @@
+{
+  "subject": "复制Nginx配置文件到项目",
+  "description": "将Nginx配置文件复制到项目的nginx/目录，并创建部署说明",
+  "activeForm": "复制Nginx配置到项目",
+  "status": "completed",
+  "id": "16",
+  "createdAt": 1772326692561,
+  "updatedAt": 1772326788474
+}

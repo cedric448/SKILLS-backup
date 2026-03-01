@@ -1,0 +1,9 @@
+{
+  "subject": "分析图片生成需求并设计实现方案",
+  "description": "分析文生图和图生图的场景,设计如何集成 CodeBuddy 的图片生成模型",
+  "activeForm": "分析需求并设计方案",
+  "status": "completed",
+  "id": "2",
+  "createdAt": 1772291506772,
+  "updatedAt": 1772291553690
+}

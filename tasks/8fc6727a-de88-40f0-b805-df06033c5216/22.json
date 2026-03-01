@@ -1,0 +1,9 @@
+{
+  "subject": "在Nginx中添加Authorization验证",
+  "description": "为/agent路径添加Bearer token验证,保护API不被未授权访问",
+  "activeForm": "添加Bearer token验证",
+  "status": "completed",
+  "id": "22",
+  "createdAt": 1772327703530,
+  "updatedAt": 1772327826710
+}

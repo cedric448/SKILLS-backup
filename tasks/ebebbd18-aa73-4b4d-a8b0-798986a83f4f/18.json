@@ -1,0 +1,9 @@
+{
+  "subject": "Task 2: Update Reply Worker to Use Paths",
+  "description": "Modify _reply_worker in bot.py to use _save_images_locally and append paths to content. Remove base64 usage.",
+  "activeForm": "Updating Reply Worker to Use Paths",
+  "status": "completed",
+  "id": "18",
+  "createdAt": 1771155251609,
+  "updatedAt": 1771155746936
+}

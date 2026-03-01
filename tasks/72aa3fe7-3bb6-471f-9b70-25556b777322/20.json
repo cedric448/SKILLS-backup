@@ -1,0 +1,9 @@
+{
+  "subject": "测试LLM筛选准确性和泛化性",
+  "description": "从数据库提取50条真实文章标题，使用当前LLM筛选配置进行测试，评估准确率、召回率和泛化能力",
+  "activeForm": "测试LLM筛选准确性",
+  "status": "completed",
+  "id": "20",
+  "createdAt": 1771346764577,
+  "updatedAt": 1771347466766
+}

@@ -1,0 +1,9 @@
+{
+  "subject": "配置防火墙规则",
+  "description": "开放图片服务器端口,允许外部访问",
+  "activeForm": "配置防火墙规则",
+  "status": "completed",
+  "id": "7",
+  "createdAt": 1772293059948,
+  "updatedAt": 1772293194329
+}

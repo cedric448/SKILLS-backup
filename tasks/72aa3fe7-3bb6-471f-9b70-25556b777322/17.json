@@ -1,0 +1,9 @@
+{
+  "subject": "重构缓存管理为服务",
+  "description": "将全局 mpCache 和 blockedAccountsMap 封装为 CacheService,便于测试和管理",
+  "activeForm": "正在重构缓存管理",
+  "status": "pending",
+  "id": "17",
+  "createdAt": 1771328545054,
+  "updatedAt": 1771328545054
+}

@@ -1,0 +1,34 @@
+{
+  "name": "_auto_c9c046f1-1e10-4558-8889-bf15e862c2e9",
+  "description": "Auto-created team for background tasks",
+  "createdAt": 1771687458230,
+  "leadAgentId": "team-lead@_auto_c9c046f1-1e10-4558-8889-bf15e862c2e9",
+  "leadSessionId": "c9c046f1-1e10-4558-8889-bf15e862c2e9",
+  "members": [
+    {
+      "agentId": "team-lead@_auto_c9c046f1-1e10-4558-8889-bf15e862c2e9",
+      "name": "team-lead",
+      "agentType": "team-lead",
+      "joinedAt": 1771687458230,
+      "tmuxPaneId": "",
+      "cwd": "/root/project-wb/n8n",
+      "subscriptions": []
+    },
+    {
+      "agentId": "general-purpose-1@_auto_c9c046f1-1e10-4558-8889-bf15e862c2e9",
+      "name": "general-purpose-1",
+      "agentType": "general-purpose",
+      "model": "lite",
+      "prompt": "将以下会话摘要追加到 /root/.codebuddy/memories/root-project-wb-n8n/context-memory.md:\n\n## 会话摘要 - 2026-02-21 23:30\n\n### 主要任务\n- ✅ 修复批次索引映射Bug (LLM API未解析问题)\n- ✅ 验证去重机制完整性\n- ✅ 完整端到端测试并推送到企业微信\n- ✅ 更新项目文档 (README, 运维手册, 问题修复记录)\n\n### 关键修复: 批次索引映射Bug\n\n**问题**: 从第2批开始88%文章被标记为\"未解析\"\n\n**根本原因**: AI返回全局索引(16-30),代码检查批次内索引(0-14),导致范围检查失败\n\n**修复方案** (llm_filter.py):\n```python\n# 关键修改: 添加start_index参数,正确转换索引\nglobal_idx = r.get('index', 0)\nrelative_idx = global_idx - start_index  # 16-16=0 ✅\nif 0 <= relative_idx < len(articles):\n    ai_judgments[relative_idx] = r\n```\n\n**修复效果**:\n- 未解析率: 88% → 0%\n- 识别率: 6.5% → 56.3%\n- 推送文章: 4篇 → 80篇\n\n### 去重机制验证\n\n**测试**: 6个核心场景全部通过\n- 哈希生成、查询、过滤、标记、唯一约束、链接优先\n- 数据库: 166条记录,0重复,<1ms查询\n\n**结论**: 去重机制完全正常 ✅\n\n### 文档更新\n\n1. **docs/问题修复记录.md** (新建): 详细记录批次索引Bug和去重验证\n2. **docs/运维手册.md**: 添加\"去重机制说明\"章节和\"问题6:重复推送\"\n3. **README.md**: 添加\"关键修复历史\"章节\n\n### 重要经验教训\n\n1. **诊断方法论**: 不要凭直觉假设问题,要通过日志和数据验证\n2. **索引映射陷阱**: 全局索引vs批次内索引转换容易出错\n3. **用户反馈价值**: 认真倾听用户的技术理解\n4. **测试重要性**: 多批次测试,验证边界条件\n\n---",
+      "color": "blue",
+      "joinedAt": 1771687458234,
+      "tmuxPaneId": "in-process",
+      "cwd": "/root/project-wb/n8n",
+      "subscriptions": [
+        "*"
+      ],
+      "backendType": "in-process"
+    }
+  ],
+  "isAutoTeam": true
+}

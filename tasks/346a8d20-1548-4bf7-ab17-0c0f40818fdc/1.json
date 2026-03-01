@@ -1,0 +1,9 @@
+{
+  "subject": "设计钉钉机器人集成方案",
+  "description": "设计将 CodeBuddy HTTP 服务接入钉钉机器人的方案，包括：\n1. 分析钉钉 Stream 模式机器人接入方式\n2. 设计消息接收和转发流程\n3. 确定技术架构和组件",
+  "activeForm": "设计钉钉机器人集成方案中",
+  "status": "completed",
+  "id": "1",
+  "createdAt": 1771127669238,
+  "updatedAt": 1771127785500
+}

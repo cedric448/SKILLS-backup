@@ -1,0 +1,9 @@
+{
+  "subject": "添加配置验证机制",
+  "description": "在 config.py 中添加 Pydantic validator,启动时验证必填配置项 (如 webhook URL),避免运行时错误",
+  "activeForm": "正在添加配置验证",
+  "status": "completed",
+  "id": "6",
+  "createdAt": 1771328516171,
+  "updatedAt": 1771332492581
+}

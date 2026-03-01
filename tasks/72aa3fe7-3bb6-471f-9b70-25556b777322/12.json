@@ -1,0 +1,9 @@
+{
+  "subject": "统一日志格式和级别",
+  "description": "制定日志规范,统一日志字段 (timestamp, level, module, message),便于日志收集和分析",
+  "activeForm": "正在统一日志格式",
+  "status": "pending",
+  "id": "12",
+  "createdAt": 1771328536014,
+  "updatedAt": 1771328536014
+}

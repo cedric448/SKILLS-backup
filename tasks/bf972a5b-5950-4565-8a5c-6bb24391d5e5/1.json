@@ -1,0 +1,9 @@
+{
+  "subject": "AI 内容筛选任务",
+  "description": "对提供的两篇文章（索引 76-77）进行 AI 相关性分析和分类。",
+  "activeForm": "正在筛选 AI 相关文章...",
+  "status": "completed",
+  "id": "1",
+  "createdAt": 1772154564116,
+  "updatedAt": 1772154575259
+}

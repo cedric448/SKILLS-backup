@@ -1,0 +1,9 @@
+{
+  "subject": "实现异步任务队列机制",
+  "description": "创建后台任务队列来处理长时间运行的请求，支持任务状态跟踪和完成通知",
+  "activeForm": "实现异步任务队列",
+  "status": "completed",
+  "id": "9",
+  "createdAt": 1772263623637,
+  "updatedAt": 1772263778510
+}

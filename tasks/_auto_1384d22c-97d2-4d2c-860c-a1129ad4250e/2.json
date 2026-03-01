@@ -1,0 +1,9 @@
+{
+  "subject": "设置定时监控任务",
+  "description": "将账号监控脚本添加到crontab，每小时自动检查一次",
+  "activeForm": "设置定时监控任务",
+  "status": "completed",
+  "id": "2",
+  "createdAt": 1771485608424,
+  "updatedAt": 1771485663980
+}

@@ -1,0 +1,9 @@
+{
+  "subject": "Phase 6: 测试与部署",
+  "description": "执行Phase 6的3个任务：\n1. 集成测试 (tests/test_integration.py)\n2. Docker部署配置 (Dockerfile, docker-compose.yml)\n3. 更新README文档\n\nWorktree路径: /root/project-wb/todolist/.worktrees/feature/wechat-crawler",
+  "activeForm": "正在执行Phase 6: 测试与部署",
+  "status": "completed",
+  "id": "13",
+  "createdAt": 1771517181759,
+  "updatedAt": 1771517336526
+}

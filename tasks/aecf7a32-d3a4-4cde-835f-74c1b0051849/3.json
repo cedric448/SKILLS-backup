@@ -1,0 +1,9 @@
+{
+  "subject": "创建 zlzchat 目录并初始化项目结构",
+  "description": "在 /root/project-wb/zlzchat/ 创建项目目录,准备 Docker 配置文件",
+  "activeForm": "正在创建 zlzchat 项目目录",
+  "status": "pending",
+  "id": "3",
+  "createdAt": 1771471629580,
+  "updatedAt": 1771471629580
+}

@@ -1,0 +1,9 @@
+{
+  "subject": "生成 HTML 仪表盘",
+  "description": "将之前生成的 Ant Design 可视化 Dashboard 转换为单文件 HTML，包含必要的 CDN 依赖。",
+  "activeForm": "正在生成 16:9 可视化页面的 HTML 版本",
+  "status": "completed",
+  "id": "7",
+  "createdAt": 1771045175974,
+  "updatedAt": 1771045365666
+}

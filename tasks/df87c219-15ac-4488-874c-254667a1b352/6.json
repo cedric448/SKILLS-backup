@@ -1,0 +1,9 @@
+{
+  "subject": "创建systemd服务文件",
+  "description": "创建dingtalk-bot.service服务文件用于系统服务管理",
+  "activeForm": "创建systemd服务文件",
+  "status": "completed",
+  "id": "6",
+  "createdAt": 1771162751085,
+  "updatedAt": 1771163153996
+}

@@ -1,0 +1,9 @@
+{
+  "subject": "分析Python脚本内容",
+  "description": "查看/root下Python脚本的内容，确认哪些是临时调试脚本，哪些需要保留",
+  "activeForm": "分析Python脚本内容",
+  "status": "completed",
+  "id": "32",
+  "createdAt": 1771421664508,
+  "updatedAt": 1771421714049
+}

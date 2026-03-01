@@ -1,0 +1,9 @@
+{
+  "subject": "修复 500 错误问题",
+  "description": "在 codebuddy_client.py 中添加重试机制 (max_retries=3)，处理 500 和 429 错误",
+  "activeForm": "修复 500 错误问题",
+  "status": "completed",
+  "id": "35",
+  "createdAt": 1771160894879,
+  "updatedAt": 1771161396198
+}

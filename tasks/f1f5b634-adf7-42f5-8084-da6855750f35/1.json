@@ -1,0 +1,9 @@
+{
+  "subject": "搜索并汇总 GitHub 高星 LLM 效率项目",
+  "description": "搜索 GitHub 上最近半年高 star 数的、结合 LLM API 且易于部署的效率工具项目，并汇总成表格。",
+  "activeForm": "正在创建任务列表以搜索 GitHub 项目",
+  "status": "completed",
+  "id": "1",
+  "createdAt": 1771065694134,
+  "updatedAt": 1771065737700
+}

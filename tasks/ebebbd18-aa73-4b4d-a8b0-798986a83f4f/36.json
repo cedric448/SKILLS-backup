@@ -1,0 +1,9 @@
+{
+  "subject": "创建端到端测试",
+  "description": "创建 tests/test_e2e.py 测试文件，测试纯文字、文字+图片、纯图片三种流程",
+  "activeForm": "创建端到端测试",
+  "status": "completed",
+  "id": "36",
+  "createdAt": 1771160908553,
+  "updatedAt": 1771161496104
+}

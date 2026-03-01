@@ -1,0 +1,9 @@
+{
+  "subject": "提交代码到 GitHub",
+  "description": "执行 git add、git commit 和 git push 将整理后的代码提交到 GitHub",
+  "activeForm": "提交代码到 GitHub",
+  "status": "completed",
+  "id": "7",
+  "createdAt": 1772301166582,
+  "updatedAt": 1772301617929
+}

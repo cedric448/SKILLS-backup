@@ -1,0 +1,9 @@
+{
+  "subject": "创建钉钉机器人 systemd 服务",
+  "description": "创建钉钉机器人的 systemd 服务配置，包括：\n1. 创建服务文件\n2. 配置服务参数\n3. 设置开机自启",
+  "activeForm": "创建钉钉机器人 systemd 服务中",
+  "status": "completed",
+  "id": "4",
+  "createdAt": 1771128744335,
+  "updatedAt": 1771128945951
+}

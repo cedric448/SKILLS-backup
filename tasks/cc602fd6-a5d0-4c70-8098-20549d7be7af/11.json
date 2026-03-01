@@ -1,0 +1,9 @@
+{
+  "subject": "测试企业微信推送",
+  "description": "将筛选后的文章推送到企业微信群,验证消息格式和推送成功",
+  "activeForm": "测试企业微信推送",
+  "status": "completed",
+  "id": "11",
+  "createdAt": 1771321675030,
+  "updatedAt": 1771321818232
+}

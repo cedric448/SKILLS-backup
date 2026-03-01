@@ -1,0 +1,9 @@
+{
+  "subject": "搜索 OpenClaw Skills 相关信息",
+  "description": "使用 WebSearch 工具搜索 OpenClaw(可能是 Claude 或类似 AI 工具)适合个人使用的 Skills,收集至少 5 个 Skills 的详细信息、介绍和安装指导。",
+  "activeForm": "正在搜索 OpenClaw Skills 信息",
+  "status": "completed",
+  "id": "1",
+  "createdAt": 1772123314661,
+  "updatedAt": 1772123349045
+}

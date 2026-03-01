@@ -1,0 +1,9 @@
+{
+  "subject": "搜索 GitHub 高星效率项目",
+  "description": "搜索 GitHub 上最近半年高星的效率项目，筛选易部署的项目，并整理成表格。",
+  "activeForm": "正在创建任务列表以搜索 GitHub 高星效率项目...",
+  "status": "in_progress",
+  "id": "1",
+  "createdAt": 1771059026455,
+  "updatedAt": 1771059035685
+}

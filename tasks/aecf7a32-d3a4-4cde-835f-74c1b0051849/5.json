@@ -1,0 +1,9 @@
+{
+  "subject": "迁移 LLM API 过滤和企业微信推送服务",
+  "description": "将 wechat 目录下的服务代码迁移到 zlzchat 项目中,适配新的架构",
+  "activeForm": "正在迁移服务代码",
+  "status": "pending",
+  "id": "5",
+  "createdAt": 1771471629585,
+  "updatedAt": 1771471629585
+}

@@ -1,0 +1,9 @@
+{
+  "subject": "比对本地wewe-rss与GitHub仓库",
+  "description": "比对本地部署的wewe-rss服务和GitHub仓库代码，找出部署差异和采集问题根因",
+  "activeForm": "比对本地wewe-rss与GitHub仓库",
+  "status": "completed",
+  "id": "1",
+  "createdAt": 1771470028525,
+  "updatedAt": 1771470359850
+}

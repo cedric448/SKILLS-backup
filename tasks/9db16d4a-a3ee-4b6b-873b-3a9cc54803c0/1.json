@@ -1,0 +1,9 @@
+{
+  "subject": "AI 内容筛选与分类 (Index 61-75)",
+  "description": "判断 15 篇文章（Index 61-75）是否与 AI 相关，并根据 AIGC、AI初创、AI融资、大模型和 AI产品进行分类标签分配和置信度打分。要求输出严格的 JSON 格式。",
+  "activeForm": "正在筛选文章相关性并分类...",
+  "status": "completed",
+  "id": "1",
+  "createdAt": 1772168920694,
+  "updatedAt": 1772168930759
+}

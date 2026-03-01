@@ -1,0 +1,9 @@
+{
+  "subject": "测试Nginx配置并重载",
+  "description": "测试nginx配置语法,重载nginx服务,验证Authorization保护生效",
+  "activeForm": "测试配置",
+  "status": "completed",
+  "id": "23",
+  "createdAt": 1772327713208,
+  "updatedAt": 1772327949113
+}

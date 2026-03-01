@@ -1,0 +1,9 @@
+{
+  "subject": "修改主程序使用并行筛选",
+  "description": "更新 wechat_pusher.py 中的文章筛选逻辑，使用新的批量并行筛选方法",
+  "activeForm": "修改主程序使用并行筛选",
+  "status": "completed",
+  "id": "23",
+  "createdAt": 1771347675207,
+  "updatedAt": 1771347895869
+}

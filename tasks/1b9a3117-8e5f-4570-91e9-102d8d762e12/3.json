@@ -1,0 +1,9 @@
+{
+  "subject": "生成 Markdown 分析报告",
+  "description": "基于分析结果生成一份完整的 Markdown 格式项目分析报告",
+  "activeForm": "正在生成 Markdown 分析报告",
+  "status": "completed",
+  "id": "3",
+  "createdAt": 1771140240115,
+  "updatedAt": 1771140348379
+}

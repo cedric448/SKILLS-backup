@@ -1,0 +1,9 @@
+{
+  "subject": "替换 any 类型为明确类型定义",
+  "description": "为 trpc.service.ts 和 feeds.service.ts 中的 any 类型添加明确的 interface 或 type 定义",
+  "activeForm": "正在消除 any 类型",
+  "status": "pending",
+  "id": "15",
+  "createdAt": 1771328545042,
+  "updatedAt": 1771328545042
+}

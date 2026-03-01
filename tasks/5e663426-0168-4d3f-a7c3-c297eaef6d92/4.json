@@ -1,0 +1,9 @@
+{
+  "subject": "构建 Docker 镜像职",
+  "description": "根据 Dockerfile 构建 Docker 镜像。",
+  "activeForm": "正在等待 Docker 镜像构建完成（导出阶段）...",
+  "status": "completed",
+  "id": "4",
+  "createdAt": 1771059567882,
+  "updatedAt": 1771062509416
+}

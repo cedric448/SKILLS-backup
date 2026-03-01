@@ -1,0 +1,9 @@
+{
+  "subject": "分析文章中的 Benchmark 测试集",
+  "description": "分析微信公众号文章 https://mp.weixin.qq.com/s/zLk7dRFreI4gVj6lJhR9OQ?scene=1&click_id=3 中提到的所有 Benchmark 测试集，并提供每个测试集的简介。",
+  "activeForm": "正在分析文章内容",
+  "status": "completed",
+  "id": "1",
+  "createdAt": 1771050995149,
+  "updatedAt": 1771051062742
+}

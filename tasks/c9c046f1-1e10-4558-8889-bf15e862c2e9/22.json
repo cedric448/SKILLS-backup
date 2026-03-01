@@ -1,0 +1,9 @@
+{
+  "subject": "完整端到端测试并推送到企业微信",
+  "description": "运行完整的RSS获取→AI筛选→企业微信推送流程,验证索引修复后的实际效果",
+  "activeForm": "执行完整端到端测试并推送到企业微信",
+  "status": "completed",
+  "id": "22",
+  "createdAt": 1771686006256,
+  "updatedAt": 1771686352052
+}

@@ -1,0 +1,9 @@
+{
+  "subject": "分析wewe-rss定时采集时账号失效问题",
+  "description": "分析为什么每次到cron定时采集时间，微信读书账号就会变成失效状态(401错误)",
+  "activeForm": "分析定时采集账号失效问题",
+  "status": "completed",
+  "id": "2",
+  "createdAt": 1771484630168,
+  "updatedAt": 1771484906632
+}

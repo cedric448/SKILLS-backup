@@ -1,0 +1,9 @@
+{
+  "subject": "添加并发控制机制",
+  "description": "为 inProgressHistoryMp 和其他共享状态添加互斥锁,避免并发问题",
+  "activeForm": "正在添加并发控制",
+  "status": "pending",
+  "id": "16",
+  "createdAt": 1771328545052,
+  "updatedAt": 1771328545052
+}

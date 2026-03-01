@@ -1,0 +1,9 @@
+{
+  "subject": "更新定时任务配置为9点/13点/18点",
+  "description": "修改.env文件中的CRON_EXPRESSION,从当前的9点和18点改为9点、13点、18点三个时间点",
+  "activeForm": "更新定时任务配置",
+  "status": "completed",
+  "id": "7",
+  "createdAt": 1771320716706,
+  "updatedAt": 1771320746459
+}

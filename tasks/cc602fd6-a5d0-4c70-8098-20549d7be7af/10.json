@@ -1,0 +1,9 @@
+{
+  "subject": "测试内容筛选功能",
+  "description": "验证大模型对抓取的文章进行语义理解筛选,只保留AI/创业/融资相关内容",
+  "activeForm": "测试内容筛选",
+  "status": "completed",
+  "id": "10",
+  "createdAt": 1771321667269,
+  "updatedAt": 1771321810962
+}

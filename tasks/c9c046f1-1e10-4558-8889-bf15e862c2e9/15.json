@@ -1,0 +1,9 @@
+{
+  "subject": "测试 RSS 获取和解析",
+  "description": "从 mock-rss-server 获取文章列表,验证 RSS 源是否正常工作",
+  "activeForm": "测试 RSS 获取和解析",
+  "status": "completed",
+  "id": "15",
+  "createdAt": 1771594588380,
+  "updatedAt": 1771594953459
+}

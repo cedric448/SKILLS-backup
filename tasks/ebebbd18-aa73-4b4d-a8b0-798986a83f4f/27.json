@@ -1,0 +1,9 @@
+{
+  "subject": "Debug Task 3: Test Pure Image Prompt",
+  "description": "Create a script to manually call CodeBuddyClient with pure image path prompt to verify it still works.",
+  "activeForm": "Creating Manual Test Script for Pure Image",
+  "status": "completed",
+  "id": "27",
+  "createdAt": 1771157762303,
+  "updatedAt": 1771157957296
+}

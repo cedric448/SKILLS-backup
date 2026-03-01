@@ -1,0 +1,9 @@
+{
+  "subject": "Phase 2: API路由实现",
+  "description": "执行Phase 2的4个任务：\n1. 公众号管理API (app/routers/accounts.py)\n2. 规则管理API (app/routers/rules.py)\n3. 文章和日志API (app/routers/articles.py, app/routers/logs.py, app/routers/system.py)\n4. 主应用入口 (app/main.py)\n\nWorktree路径: /root/project-wb/todolist/.worktrees/feature/wechat-crawler",
+  "activeForm": "正在执行Phase 2: API路由实现",
+  "status": "completed",
+  "id": "9",
+  "createdAt": 1771516310075,
+  "updatedAt": 1771516415270
+}

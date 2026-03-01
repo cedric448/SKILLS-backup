@@ -1,0 +1,9 @@
+{
+  "subject": "修复 SQL 注入安全漏洞",
+  "description": "重构 database.py:175 的 SQL 查询,使用参数化查询替代字符串拼接,消除 SQL 注入风险",
+  "activeForm": "正在修复 SQL 注入漏洞",
+  "status": "completed",
+  "id": "4",
+  "createdAt": 1771328516149,
+  "updatedAt": 1771331638234
+}

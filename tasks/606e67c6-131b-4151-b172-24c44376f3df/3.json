@@ -1,0 +1,9 @@
+{
+  "subject": "生成 MCP 信息图 HTML",
+  "description": "创建一个单页 HTML 文件，使用 CSS 模拟 Ant Design 风格，以 16:9 横版布局展示 MCP 报告的核心内容，包括概念、架构、能力和实战案例。",
+  "activeForm": "信息图 HTML 已生成",
+  "status": "completed",
+  "id": "3",
+  "createdAt": 1771077400084,
+  "updatedAt": 1771077473578
+}

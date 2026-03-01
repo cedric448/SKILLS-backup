@@ -1,0 +1,9 @@
+{
+  "subject": "修改推送逻辑以遍历所有公众号",
+  "description": "修改代码逻辑,确保推送时遍历所有订阅的公众号内容,而不是遗漏某些源",
+  "activeForm": "修改推送逻辑以遍历所有公众号ing",
+  "status": "completed",
+  "id": "4",
+  "createdAt": 1771324339363,
+  "updatedAt": 1771324807565
+}

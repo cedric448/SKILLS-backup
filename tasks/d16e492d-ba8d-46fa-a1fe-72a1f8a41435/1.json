@@ -1,0 +1,9 @@
+{
+  "subject": "文章 AI 相关性筛选及分类",
+  "description": "对 15 篇文章进行 AI 相关性判断和分类，并输出 JSON 格式结果。",
+  "activeForm": "文章ing AI 相关性筛选及分类",
+  "status": "pending",
+  "id": "1",
+  "createdAt": 1772154463657,
+  "updatedAt": 1772154463657
+}

@@ -1,0 +1,9 @@
+{
+  "subject": "生成Markdown报告和PDF",
+  "description": "整合所有分析内容生成Markdown报告，并转换为PDF文档",
+  "activeForm": "生成Markdown报告和PDF",
+  "status": "pending",
+  "id": "6",
+  "createdAt": 1771172949725,
+  "updatedAt": 1771172949725
+}

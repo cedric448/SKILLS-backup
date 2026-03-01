@@ -1,0 +1,9 @@
+{
+  "subject": "全局安装n8n",
+  "description": "使用npm全局安装n8n工作流自动化工具",
+  "activeForm": "正在全局安装n8n",
+  "status": "completed",
+  "id": "1",
+  "createdAt": 1771573208363,
+  "updatedAt": 1771573460215
+}

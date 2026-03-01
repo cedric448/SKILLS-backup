@@ -1,0 +1,9 @@
+{
+  "subject": "更新 LLM API 地址",
+  "description": "将 src/llm_filter.py 中的 API 地址从 http://43.132.153.123/agent 更新为 http://119.28.50.67/agent",
+  "activeForm": "更新 LLM API 地址",
+  "status": "completed",
+  "id": "7",
+  "createdAt": 1772117529715,
+  "updatedAt": 1772117612465
+}

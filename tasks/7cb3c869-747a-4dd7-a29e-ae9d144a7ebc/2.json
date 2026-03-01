@@ -1,0 +1,9 @@
+{
+  "subject": "创建核心 Agents 体系",
+  "description": "创建 4 个核心 agent: planner, code-reviewer, tdd-guide, security-reviewer",
+  "activeForm": "创建核心 Agents 体系",
+  "status": "completed",
+  "id": "2",
+  "createdAt": 1772352655804,
+  "updatedAt": 1772352851723
+}

@@ -1,0 +1,9 @@
+{
+  "subject": "提交本地更改",
+  "description": "将所有修改和新增的文件添加到 git 并创建提交",
+  "activeForm": "提交本地更改",
+  "status": "in_progress",
+  "id": "2",
+  "createdAt": 1772353591832,
+  "updatedAt": 1772353608816
+}

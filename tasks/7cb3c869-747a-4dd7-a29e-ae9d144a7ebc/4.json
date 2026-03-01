@@ -1,0 +1,9 @@
+{
+  "subject": "创建核心快捷命令",
+  "description": "创建 /review, /plan, /secure, /tdd 四个核心命令",
+  "activeForm": "创建核心快捷命令",
+  "status": "completed",
+  "id": "4",
+  "createdAt": 1772352919588,
+  "updatedAt": 1772353021429
+}

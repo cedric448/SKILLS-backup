@@ -1,0 +1,9 @@
+{
+  "subject": "分析当前配置并制定优化方案",
+  "description": "分析用户当前的 CodeBuddy 配置,参考 ECC 项目结构,制定个性化的优化方案",
+  "activeForm": "分析当前配置并制定优化方案",
+  "status": "completed",
+  "id": "1",
+  "createdAt": 1772352592989,
+  "updatedAt": 1772353027045
+}

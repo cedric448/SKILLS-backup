@@ -1,0 +1,9 @@
+{
+  "subject": "更新远程仓库地址",
+  "description": "将 origin 远程仓库从 SKILLS-backup 更改为 codebuddy-code-backup",
+  "activeForm": "更新远程仓库地址",
+  "status": "completed",
+  "id": "1",
+  "createdAt": 1772353591822,
+  "updatedAt": 1772353608813
+}

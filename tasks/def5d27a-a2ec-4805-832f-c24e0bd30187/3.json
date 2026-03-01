@@ -1,0 +1,9 @@
+{
+  "subject": "推送到 GitHub",
+  "description": "将本地提交推送到 GitHub 远程仓库",
+  "activeForm": "推送到 GitHub",
+  "status": "pending",
+  "id": "3",
+  "createdAt": 1772353591836,
+  "updatedAt": 1772353591836
+}

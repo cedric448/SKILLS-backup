@@ -1,0 +1,9 @@
+{
+  "subject": "创建记忆系统目录结构",
+  "description": "创建 memories/ 目录,包括 global 和项目级记忆文件",
+  "activeForm": "创建记忆系统目录结构",
+  "status": "completed",
+  "id": "3",
+  "createdAt": 1772352858795,
+  "updatedAt": 1772352914302
+}

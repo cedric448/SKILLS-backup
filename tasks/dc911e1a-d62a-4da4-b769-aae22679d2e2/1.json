@@ -2,8 +2,8 @@
   "subject": "初始化 git 仓库并提交到 GitHub",
   "description": "将 /root/.codebuddy 目录初始化为 git 仓库,添加所有文件,创建提交并推送到 https://github.com/cedric448/SKILLS-backup",
   "activeForm": "初始化 git 仓库并提交到 GitHub",
-  "status": "in_progress",
+  "status": "completed",
   "id": "1",
   "createdAt": 1772351368187,
-  "updatedAt": 1772351372378
+  "updatedAt": 1772351771575
 }
